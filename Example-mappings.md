@@ -147,7 +147,7 @@ cmp.setup {
       local surround_end = surround:sub(col)
 
       replace[1] = surround:sub(0, col - 1)..replace[1]
-      replace[#replace] = replace[#replace]..(#surround_end > 1 and ' '..surround_end or '')
+      replace[#replace] = replace[#replace]..(#surround_end > 1 and ' ' or '')..surround_end
       if indent ~= '' then
         for i, line in ipairs(replace) do
           replace[i] = indent..line
