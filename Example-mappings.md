@@ -105,6 +105,7 @@ end
 local cmp = require('cmp')
 cmp.setup {
   -- ... Your other configuration ...
+
   mapping = {
 
     -- ... Your other configuration ...
@@ -115,22 +116,22 @@ cmp.setup {
     },
 
     ['<Tab>'] = function(fallback)
-      if vim.fn.pumvisible() == 1 then
-        cmp.select_next_item()
-      elseif has_words_before() then
-        fallback()
-      else
-        cmp.complete()
+      if not cmp.select_next_item() then
+        if has_words_before() then
+          fallback()
+        else
+          cmp.complete()
+        end
       end
     end,
 
     ['<S-Tab>'] = function(fallback)
-      if vim.fn.pumvisible() == 1 then
-        cmp.select_prev_item()
-      elseif has_words_before() then
-        fallback()
-      else
-        cmp.complete()
+      if not cmp.select_prev_item() then
+        if has_words_before() then
+          fallback()
+        else
+          cmp.complete()
+        end
       end
     end,
   },
