@@ -7,7 +7,7 @@ You can use the following examples.
 ```lua
 local has_words_before = function()
   local cursor = vim.api.nvim_win_get_cursor(0)
-  return (vim.api.nvim_buf_get_lines(0, cursor[1] - 1, cursor[1], true)[1] or ''):sub(cursor[2], cursor[2]):match('%s') 
+  return not (vim.api.nvim_get_current_line():sub(1, cursor[2]):match('^%s$')
 end
 
 local cmp = require('cmp')
@@ -21,9 +21,9 @@ cmp.setup {
 
     ['<Tab>'] = cmp.mapping(function(fallback)
       if vim.fn.pumvisible() == 1 then
-        vim.api.nvim_feedkeys(vim.api.nvim_replace_termcodes('<C-n>', true, true, true), 'n')
+        vim.api.nvim_feedkeys(vim.api.nvim_replace_termcodes('<C-n>', true, true, true), 'n', true)
       elseif has_words_before() and vim.fn['vsnip#available']() == 1 then
-        vim.api.nvim_feedkeys(vim.api.nvim_replace_termcodes('<Plug>(vsnip-expand-or-jump)', true, true, true), '')
+        vim.api.nvim_feedkeys(vim.api.nvim_replace_termcodes('<Plug>(vsnip-expand-or-jump)', true, true, true), '', true)
       else
         fallback() -- The fallback function sends a already mapped key. In this case, it's probably `<Tab>`.
       end
@@ -31,7 +31,7 @@ cmp.setup {
 
     ['<S-Tab>'] = cmp.mapping(function()
       if vim.fn.pumvisible() == 1 then
-        vim.api.nvim_feedkeys(t('<C-p>'), 'n', true)
+        vim.api.nvim_feedkeys(vim.api.nvim_replace_termcodes('<C-p>', true, true, true), 'n', true)
       elseif vim.fn['vsnip#jumpable'](-1) == 1 then
         vim.api.nvim_feedkeys(vim.api.nvim_replace_termcodes('<Plug>(vsnip-jump-prev)', true, true, true), '', true)
       end
@@ -51,10 +51,10 @@ cmp.setup {
 ```lua
 local has_words_before = function()
   local cursor = vim.api.nvim_win_get_cursor(0)
-  return (vim.api.nvim_buf_get_lines(0, cursor[1] - 1, cursor[1], true)[1] or ''):sub(cursor[2], cursor[2]):match('%s') 
+  return not (vim.api.nvim_get_current_line():sub(1, cursor[2]):match('^%s$')
 end
 
-local luasnip = 
+local luasnip = require('luasnip')
 local cmp = require('cmp')
 cmp.setup {
 
@@ -66,7 +66,7 @@ cmp.setup {
 
     ['<Tab>'] = cmp.mapping(function(fallback)
       if vim.fn.pumvisible() == 1 then
-        vim.api.nvim_feedkeys(vim.api.nvim_replace_termcodes('<C-n>', true, true, true), 'n')
+        vim.api.nvim_feedkeys(vim.api.nvim_replace_termcodes('<C-n>', true, true, true), 'n', true)
       elseif has_words_before() and luasnip.expand_or_jumpable() then
         vim.api.nvim_feedkeys(vim.api.nvim_replace_termcodes('<Plug>luasnip-expand-or-jump', true, true, true), '')
       else
@@ -76,8 +76,8 @@ cmp.setup {
 
     ['<S-Tab>'] = cmp.mapping(function()
       if vim.fn.pumvisible() == 1 then
-        vim.api.nvim_feedkeys(t('<C-p>'), 'n', true)
-      elseif luasnip.jumpable(-1) == 1 then
+        vim.api.nvim_feedkeys(vim.api.nvim_replace_termcodes('<C-p>', true, true, true), 'n', true)
+      elseif luasnip.jumpable(-1) then
         vim.api.nvim_feedkeys(vim.api.nvim_replace_termcodes('<Plug>luasnip-jump-prev', true, true, true), '', true)
       end
     end, { 'i', 's' }),
@@ -96,61 +96,60 @@ cmp.setup {
 Snippets don't expand with `<Tab>` in this config. Use `<C-Space>`.
 
 ```lua
-local cmp = require 'cmp'
 
-local function check_backspace()
-  local line, col = unpack(vim.api.nvim_win_get_cursor(0))
-  return col == 0 or vim.api.nvim_buf_get_lines(0, line - 1, line, true)[1]:sub(col, col):match '%s' ~= nil
+local has_words_before = function()
+  local cursor = vim.api.nvim_win_get_cursor(0)
+  return not (vim.api.nvim_get_current_line():sub(1, cursor[2]):match('^%s$')
 end
 
-local complete = cmp.mapping.complete(function() end)
-local select_next_item = cmp.mapping.select_next_item()
-local select_prev_item = cmp.mapping.select_prev_item()
-
+local cmp = require('cmp')
 cmp.setup {
-  -- Other configuration …
+  -- ... Your other configuration ...
   mapping = {
-    -- Other mappings …
+
+    -- ... Your other configuration ...
 
     ['<C-Space>'] = cmp.mapping.confirm {
       behavior = cmp.ConfirmBehavior.Insert,
       select = true,
     },
 
-    ['<Tab>'] = cmp.mapping(function(fallback)
+    ['<Tab>'] = function(fallback)
       if vim.fn.pumvisible() == 1 then
-        select_next_item()
-      elseif check_backspace() then
-        fallback()
+        cmp.select_next_item()
+      elseif has_words_before() then
+        cmp.complete()
       else
-        complete()
+        fallback()
       end
-    end, {'i'}),
+    end),
 
-    ['<S-Tab>'] = cmp.mapping(function(fallback)
+    ['<S-Tab>'] = function(fallback)
       if vim.fn.pumvisible() == 1 then
-        select_prev_item()
-      elseif check_backspace() then
-        fallback()
+        cmp.select_prev_item()
+      elseif has_words_before() then
+        cmp.complete()
       else
-        complete()
+        fallback()
       end
-    end, {'i'}),
+    end,
   },
 
   snippet = {
+    -- We recommend using *actual* snippet engine.
+    -- It's a simple implementation so it might not work in some of the cases.
     expand = function(args)
       local line_num, col = unpack(vim.api.nvim_win_get_cursor(0))
-      local line_text = vim.api.nvim_buf_get_lines(0, line_num - 1, line_num, true)[1]
+      local line_text = vim.api.nvim_get_current_line()
       local indent = string.match(line_text, '^%s*')
       local replace = vim.split(args.body, '\n', true)
 
       local surround = string.match(line_text, '%S.*') or ''
-      replace[1] = surround:sub(0, col - 1)..replace[1]
-      replace[#replace] = replace[#replace]..' '..surround:sub(col)
+      replace[1] = surround:sub(0, col - 1) .. replace[1]
+      replace[#replace] = replace[#replace] .. ' ' .. surround:sub(col)
       if indent ~= '' then
         for i, line in ipairs(replace) do
-          replace[i] = indent..line
+          replace[i] = indent .. line
         end
       end
 
@@ -158,6 +157,6 @@ cmp.setup {
     end,
   },
 
-  -- Other configuration …
+  -- ... Your other configuration ...
 }
 ```
