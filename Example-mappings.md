@@ -6,8 +6,8 @@ You can use the following examples.
 
 ```lua
 local has_words_before = function()
-  local cursor = vim.api.nvim_win_get_cursor(0)
-  return not vim.api.nvim_get_current_line():sub(1, cursor[2]):match('^%s$')
+  local line, col = unpack(vim.api.nvim_win_get_cursor(0))
+  return col == 0 or vim.api.nvim_buf_get_lines(0, line - 1, line, true)[1]:sub(col, col):match('%s') ~= nil
 end
 
 local cmp = require('cmp')
@@ -50,8 +50,8 @@ cmp.setup {
 
 ```lua
 local has_words_before = function()
-  local cursor = vim.api.nvim_win_get_cursor(0)
-  return not vim.api.nvim_get_current_line():sub(1, cursor[2]):match('^%s$')
+  local line, col = unpack(vim.api.nvim_win_get_cursor(0))
+  return col == 0 or vim.api.nvim_buf_get_lines(0, line - 1, line, true)[1]:sub(col, col):match('%s') ~= nil
 end
 
 local luasnip = require('luasnip')
@@ -98,8 +98,8 @@ Snippets don't expand with `<Tab>` in this config. Use `<C-Space>`.
 ```lua
 
 local has_words_before = function()
-  local cursor = vim.api.nvim_win_get_cursor(0)
-  return not vim.api.nvim_get_current_line():sub(1, cursor[2]):match('^%s$')
+  local line, col = unpack(vim.api.nvim_win_get_cursor(0))
+  return col == 0 or vim.api.nvim_buf_get_lines(0, line - 1, line, true)[1]:sub(col, col):match('%s') ~= nil
 end
 
 local cmp = require('cmp')
