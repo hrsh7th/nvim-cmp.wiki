@@ -7,7 +7,7 @@ You can use the following examples.
 ```lua
 local has_words_before = function()
   local line, col = unpack(vim.api.nvim_win_get_cursor(0))
-  return col == 0 or vim.api.nvim_buf_get_lines(0, line - 1, line, true)[1]:sub(col, col):match('%s') ~= nil
+  return vim.api.nvim_buf_get_lines(0, line - 1, line, true)[1]:sub(col, col):match('%s') == nil
 end
 
 local cmp = require('cmp')
@@ -51,7 +51,7 @@ cmp.setup {
 ```lua
 local has_words_before = function()
   local line, col = unpack(vim.api.nvim_win_get_cursor(0))
-  return col == 0 or vim.api.nvim_buf_get_lines(0, line - 1, line, true)[1]:sub(col, col):match('%s') ~= nil
+  return vim.api.nvim_buf_get_lines(0, line - 1, line, true)[1]:sub(col, col):match('%s') == nil
 end
 
 local luasnip = require('luasnip')
@@ -99,7 +99,7 @@ Snippets don't expand with `<Tab>` in this config. Use `<C-Space>`.
 
 local has_words_before = function()
   local line, col = unpack(vim.api.nvim_win_get_cursor(0))
-  return col == 0 or vim.api.nvim_buf_get_lines(0, line - 1, line, true)[1]:sub(col, col):match('%s') ~= nil
+  return vim.api.nvim_buf_get_lines(0, line - 1, line, true)[1]:sub(col, col):match('%s') == nil
 end
 
 local cmp = require('cmp')
@@ -118,9 +118,9 @@ cmp.setup {
     ['<Tab>'] = function(fallback)
       if not cmp.select_next_item() then
         if has_words_before() then
-          fallback()
-        else
           cmp.complete()
+        else
+          fallback()
         end
       end
     end,
@@ -128,9 +128,9 @@ cmp.setup {
     ['<S-Tab>'] = function(fallback)
       if not cmp.select_prev_item() then
         if has_words_before() then
-          fallback()
-        else
           cmp.complete()
+        else
+          fallback()
         end
       end
     end,
