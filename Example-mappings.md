@@ -117,20 +117,20 @@ cmp.setup {
     ['<Tab>'] = function(fallback)
       if vim.fn.pumvisible() == 1 then
         cmp.select_next_item()
-      elseif has_words_before() then
-        cmp.complete()
-      else
+      elseif check_backspace() then
         fallback()
+      else
+        cmp.complete()
       end
-    end),
+    end,
 
     ['<S-Tab>'] = function(fallback)
       if vim.fn.pumvisible() == 1 then
         cmp.select_prev_item()
-      elseif has_words_before() then
-        cmp.complete()
-      else
+      elseif check_backspace() then
         fallback()
+      else
+        cmp.complete()
       end
     end,
   },
