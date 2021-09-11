@@ -55,7 +55,7 @@ local has_words_before = function()
 end
 
 local feedkey = function(key)
-  return vim.api.nvim_feedkeys(vim.api.nvim_replace_termcodes(key, true, true, true), "n", true)
+  vim.api.nvim_feedkeys(vim.api.nvim_replace_termcodes(key, true, true, true), "n", true)
 end
 
 local luasnip = require("luasnip")
