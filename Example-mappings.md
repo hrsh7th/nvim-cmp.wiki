@@ -67,10 +67,10 @@ cmp.setup {
     ['<Tab>'] = cmp.mapping(function(fallback)
       if vim.fn.pumvisible() == 1 then
         vim.api.nvim_feedkeys(vim.api.nvim_replace_termcodes('<C-n>', true, true, true), 'n', true)
-      elseif has_words_before() and luasnip.expand_or_jumpable() then
-        -- vim.api.nvim_feedkeys(vim.api.nvim_replace_termcodes('<Plug>luasnip-expand-or-jump', true, true, true), '', true)
-        -- A smarter way
+      elseif luasnip.expand_or_jumpable() then
         luasnip.expand_or_jump()
+      elseif has_words_before() then
+        cmp.complete()
       else
         fallback() -- The fallback function sends a already mapped key. In this case, it's probably `<Tab>`.
       end
@@ -80,9 +80,9 @@ cmp.setup {
       if vim.fn.pumvisible() == 1 then
         vim.api.nvim_feedkeys(vim.api.nvim_replace_termcodes('<C-p>', true, true, true), 'n', true)
       elseif luasnip.jumpable(-1) then
-        -- vim.api.nvim_feedkeys(vim.api.nvim_replace_termcodes('<Plug>luasnip-jump-prev', true, true, true), '', true)
-        -- A smarter way
         luasnip.jump(-1)
+      else
+        fallback()
       end
     end, { 'i', 's' }),
 
