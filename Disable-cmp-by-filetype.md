@@ -6,5 +6,5 @@ local cmp = require("cmp")
 
 Here is an example of disabling cmp when `&filetype = python`
 ```vim
-au FileType python lua require("cmp").setup.buffer({completion={autocomplete=false}})
+au FileType python lua require("cmp").setup.buffer({ enabled = false })
 ```
