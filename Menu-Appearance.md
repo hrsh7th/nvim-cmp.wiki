@@ -113,3 +113,47 @@ highlight! CmpItemKindUnit guibg=NONE guifg=#D4D4D4
 With the official [vs code codicons](https://microsoft.github.io/vscode-codicons/), the results look like this:
 
 ![VS Code Dark+ Theme Colors and Icons](https://elsewebdevelopment.com/wp-content/uploads/nvim-cmp-dark-plus.png)
+
+# How to add VS Code Codicons to the Menu
+
+You can obtain the `codicon.ttf` font file by installing `npm i @vscode/codicons` and finding it within `node_modules`. Double click on it to install (at least on Linux). Uninstall the node package once the font is installed. 
+
+The definitions are:
+
+```lua
+local cmp_kinds = {
+  Text = '  ',
+  Method = '  ',
+  Function = '  ',
+  Constructor = '  ',
+  Field = '  ',
+  Variable = '  ',
+  Class = '  ',
+  Interface = '  ',
+  Module = '  ',
+  Property = '  ',
+  Unit = '  ',
+  Value = '  ',
+  Enum = '  ',
+  Keyword = '  ',
+  Snippet = '  ',
+  Color = '  ',
+  File = '  ',
+  Reference = '  ',
+  Folder = '  ',
+  EnumMember = '  ',
+  Constant = '  ',
+  Struct = '  ',
+  Event = '  ',
+  Operator = '  ',
+  TypeParameter = '  ',
+}
+```
+```lua
+  formatting = {
+    format = function(_, vim_item)
+      vim_item.kind = (cmp_kinds[vim_item.kind] or '') .. vim_item.kind
+      return vim_item
+    end,
+  },
+```
