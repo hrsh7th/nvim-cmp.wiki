@@ -90,7 +90,7 @@ cmp.setup {
 ```
 # How to add Visual Studio Code Dark+ Theme Colors to the Menu
 
-Since the addition of [specific kind highlights](https://github.com/hrsh7th/nvim-cmp#cmpitemkindkind_name) you can emulate the Dark+ Theme of VS Code using the following settings (if your theme does not provide them):
+Since the addition of [specific kind highlights](https://github.com/hrsh7th/nvim-cmp#cmpitemkindkind_name) you can emulate the Dark+ Theme of VS Code using the following settings (if your theme does not already provide them):
 
 ```vim
 " gray
