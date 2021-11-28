@@ -114,7 +114,7 @@ With the official [vs code codicons](https://microsoft.github.io/vscode-codicons
 
 ![VS Code Dark+ Theme Colors and Icons](https://elsewebdevelopment.com/wp-content/uploads/nvim-cmp-dark-plus.png)
 
-# How to add VS Code Codicons to the Menu
+# How to add Visual Studio Code Codicons to the Menu
 
 You can obtain the `codicon.ttf` font file by installing `npm i @vscode/codicons` and finding it within `node_modules`. Double click on it to install (at least on Linux). Uninstall the node package once the font is installed. 
 
