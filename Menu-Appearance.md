@@ -160,3 +160,15 @@ local cmp_kinds = {
     end,
   },
 ```
+
+Alternatively, if you want to mimic VS Code's menu appearance you can use this setup:
+
+```lua
+  formatting = {
+    fields = { "kind", "abbr" },
+    format = function(_, vim_item)
+      vim_item.kind = cmp_kinds[vim_item.kind] or ""
+      return vim_item
+    end,
+  },
+```
