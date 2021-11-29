@@ -119,6 +119,7 @@ With the official [vs code codicons](https://microsoft.github.io/vscode-codicons
 # How to add Visual Studio Code Codicons to the Menu
 
 You can obtain the `codicon.ttf` font file by installing `npm i @vscode/codicons` and finding it within `node_modules`. Double click on it to install (at least on Linux). Uninstall the node package once the font is installed. 
+An alternative way of getting the font is by downloading the [source code](https://github.com/microsoft/vscode-codicons/releases). The `codicon.ttf` file is in the `dist` folder. 
 
 The definitions are:
 
