@@ -114,7 +114,7 @@ With the official [vs code codicons](https://microsoft.github.io/vscode-codicons
 
 ![VS Code Dark+ Theme Colors and Icons](https://elsewebdevelopment.com/wp-content/uploads/nvim-cmp-dark-plus.png)
 
-(To add these colors directly to the `tomasiser/vim-code-dark` theme before they are merged see https://github.com/tomasiser/vim-code-dark/pull/87)
+(These colors are now included in `tomasiser/vim-code-dark`)
 
 # How to add Visual Studio Code Codicons to the Menu
 
