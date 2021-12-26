@@ -393,8 +393,9 @@ cmp.setup({
         local entry = cmp.get_selected_entry()
 	if not entry then
 	  cmp.select_next_item({ behavior = cmp.SelectBehavior.Select })
+	else
+	  cmp.confirm()
 	end
-	cmp.confirm()
       else
         fallback()
       end
