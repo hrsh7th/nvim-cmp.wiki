@@ -88,6 +88,33 @@ cmp.setup {
   },
 }
 ```
+To combine both, try this:
+```lua
+local cmp = require('cmp')
+cmp.setup {
+  formatting = {
+    format = function(entry, vim_item)
+      local prsnt, lspkind = pcall(require, "lspkind")
+        if not prsnt then
+	  -- Kind icons
+	  vim_item.kind = string.format('%s %s', kind_icons[vim_item.kind], vim_item.kind) -- This concatonates the icons with the name of the item kind
+	  -- Source
+	  vim_item.menu = ({
+	    buffer = "[Buffer]",
+	    nvim_lsp = "[LSP]",
+	    luasnip = "[LuaSnip]",
+	    nvim_lua = "[Lua]",
+            latex_symbols = "[LaTeX]",
+	  })[entry.source.name]
+	  return vim_item
+	else
+	  return lspkind.cmp_format()
+	end
+      end
+  },
+
+}
+```
 # How to add Visual Studio Code Dark+ Theme Colors to the Menu
 
 Since the addition of [specific kind highlights](https://github.com/hrsh7th/nvim-cmp#cmpitemkindkind_name) you can emulate the Dark+ Theme of VS Code using the following settings (if your theme does not already provide them):
