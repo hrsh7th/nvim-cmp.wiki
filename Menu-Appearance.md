@@ -88,7 +88,7 @@ cmp.setup {
   },
 }
 ```
-To combine both, try this:
+To combine both (lspkind and your own kind_icons when lspkind plugin is not installed), try this:
 ```lua
 local cmp = require('cmp')
 cmp.setup {
