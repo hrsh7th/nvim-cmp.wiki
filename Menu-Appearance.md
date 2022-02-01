@@ -1,3 +1,30 @@
+# Menu Type
+
+`cmp` support three different completion menu types:
+1. Custom popup menu, supporting item highlights, etc.
+2. Custom wildmenu, displaying items horizontally on the bottom of the window (userful for search in cmdline mode)
+3. Native menu (experimental)
+
+By default, the Custom menu is enabled. This can be changed as follows:
+```lua
+cmp.setup({
+   view = {            
+      entries = "custom" -- can be "custom", "wildmenu" or "native"
+   }                   
+})
+
+```
+
+For wildmenu, you can specify the separator between items. Also, in the following, we also set up `wildmenu` in `cmdline` mode:
+```lua
+cmp.setup.cmdline('/', {                                  
+  view = {                                                
+    entries = {name = 'wildmenu', separator = '|' }       
+  },                                                      
+})                                                        
+```
+
+
 # Basic Customisations
 
 You can display the fancy icons to completion-menu with [lspkind-nvim](https://github.com/onsails/lspkind-nvim).
