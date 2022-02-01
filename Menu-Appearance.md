@@ -24,6 +24,9 @@ cmp.setup.cmdline('/', {
 })                                                        
 ```
 
+The above config results in the following:
+
+![Peek 2022-01-14 13-30](https://user-images.githubusercontent.com/4946827/149509010-9e1af916-bb4f-4a07-b7ce-e4fefc691c1c.gif)
 
 # Basic Customisations
 
