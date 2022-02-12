@@ -11,7 +11,7 @@ See https://github.com/hrsh7th/nvim-cmp/issues/519#issuecomment-969674104
 See https://github.com/hrsh7th/nvim-cmp/pull/676#issuecomment-1002532096
 
 ```lua
-cmd.setup({
+cmp.setup({
     enabled = function()
       -- disable completion in comments
       local context = require 'cmp.config.context'
