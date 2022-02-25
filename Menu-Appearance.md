@@ -44,14 +44,14 @@ cmp.setup {
 }
 ```
 
-You can optionally append `with_text = true` into `lspkind.cmp_format()` to show the name of item kinds.
+You can optionally append `mode = "symbol_text"` or `mode = "text_symbol"` into `lspkind.cmp_format()` to also show the name of item's kind.
 
 To display the source of the completion items, add `menu` and put the source names in the table.
 
 ```diff
 formatting = {
   format = lspkind.cmp_format({
-    with_text = true,
+    mode = "symbol_text",
 +   menu = ({
 +     buffer = "[Buffer]",
 +     nvim_lsp = "[LSP]",
