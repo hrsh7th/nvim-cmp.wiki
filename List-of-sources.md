@@ -1,0 +1,63 @@
+Here is a list of available source plugins. Within each category, they are sorted alphabetically by the name of the source.
+
+Do you miss a specific plugin? Feel free to add it to the list by editing this Wiki page!
+
+## Snippets
+- `luasnip` - [saadparwaiz1/cmp_luasnip](https://github.com/saadparwaiz1/cmp_luasnip)
+- `neosnippet` - [notomo/cmp-neosnippet](https://github.com/notomo/cmp-neosnippet)
+- `snippy` - [dcampos/cmp-snippy](https://github.com/dcampos/cmp-snippy)
+- `ultisnips` - [quangnguyen30192/cmp-nvim-ultisnips](https://github.com/quangnguyen30192/cmp-nvim-ultisnips)
+- `vsnip` - [hrsh7th/cmp-vsnip](https://github.com/hrsh7th/cmp-vsnip)
+
+## Buffer / Vim-builtin functionality
+- `buffer` - [hrsh7th/cmp-buffer](https://github.com/hrsh7th/cmp-buffer)
+- `calc` - [hrsh7th/cmp-calc](https://github.com/hrsh7th/cmp-calc): evaluating mathematical expressions
+- `dictionary` - [uga-rosa/cmp-dictionary](https://github.com/uga-rosa/cmp-dictionary)
+- `digraphs` - [dmitmel/cmp-digraphs](https://github.com/dmitmel/cmp-digraphs): Vim digraphs
+- `omni` - [hrsh7th/cmp-omni](https://github.com/hrsh7th/cmp-omni): based on Vim's omnifunc
+- `spell` - [f3fora/cmp-spell](https://github.com/f3fora/cmp-spell): based on Vim's spellsuggest
+
+## LSP
+- `nvim_lsp` - [hrsh7th/cmp-nvim-lsp](https://github.com/hrsh7th/cmp-nvim-lsp)
+- `nvim_lsp_document_symbol` - [hrsh7th/cmp-nvim-lsp-document-symbol](https://github.com/hrsh7th/cmp-nvim-lsp-document-symbol)
+- `nvim_lsp_signature_help` - [hrsh7th/cmp-nvim-lsp-signature-help](https://github.com/hrsh7th/cmp-nvim-lsp-signature-help)
+- `vim_lsp` - [dmitmel/cmp-vim-lsp](https://github.com/dmitmel/cmp-vim-lsp)
+
+## Filesystem paths
+- `path` - [hrsh7th/cmp-path](https://github.com/hrsh7th/cmp-path): paths of files and folders
+
+## Git
+- `cmp_git` - [petertriho/cmp-git](https://github.com/petertriho/cmp-git): Git commits, issues, pull requests, etc.
+- `conventionalcommits` - [davidsierradz/cmp-conventionalcommits](https://github.com/davidsierradz/cmp-conventionalcommits): Conventional Commits keywords (e.g. 'feat' / 'chore')
+
+## Command line
+- `cmdline` - [hrsh7th/cmp-cmdline](https://github.com/hrsh7th/cmp-cmdline): command line suggestions
+
+## Fuzzy finding
+- `fuzzy_buffer` - [tzachar/cmp-fuzzy-buffer](https://github.com/tzachar/cmp-fuzzy-buffer): fuzzy.nvim buffer words
+- `fuzzy_path` - [tzachar/cmp-fuzzy-path](https://github.com/tzachar/cmp-fuzzy-path): fuzzy.nvim filesystem paths
+- `rg` - [lukas-reineke/cmp-rg](https://github.com/lukas-reineke/cmp-rg): ripgrep results
+
+## Shell
+- `fish` - [mtoohey31/cmp-fish](https://github.com/mtoohey31/cmp-fish): Fish shell
+- `zsh` - [tamago324/cmp-zsh](https://github.com/tamago324/cmp-zsh): Zsh shell
+
+## Dependencies
+- `crates` - [Saecki/crates.nvim](https://github.com/Saecki/crates.nvim): crates.io dependencies
+- `npm` - [David-Kunz/cmp-npm](https://github.com/David-Kunz/cmp-npm): npm packages and versions
+
+## Miscellaneous
+- `cmp-clippy` - [vappolinario/cmp-clippy](https://github.com/vappolinario/cmp-clippy): VSCode Clippy extension
+- `cmp_tabnine` - [tzachar/cmp-tabnine](https://github.com/tzachar/cmp-tabnine)
+- `copilot` - [hrsh7th/cmp-copilot](https://github.com/hrsh7th/cmp-copilot): suggestions from copilot.vim
+- `emoji` - [hrsh7th/cmp-emoji](https://github.com/hrsh7th/cmp-emoji): Markdown emojis
+- `greek` - [max397574/cmp-greek](https://github.com/max397574/cmp-greek): Greek letters
+- `latex_symbols` - [kdheepak/cmp-latex-symbols](https://github.com/kdheepak/cmp-latex-symbols)
+- `look` - [octaltree/cmp-look](https://github.com/octaltree/cmp-look): Linux look command
+- `nvim_lua` - [hrsh7th/cmp-nvim-lua](https://github.com/hrsh7th/cmp-nvim-lua): Neovim's Lua API
+- `orgmode` - [nvim-orgmode/orgmode](https://github.com/nvim-orgmode/orgmode)
+- `pandoc_references` - [jc-doyle/cmp-pandoc-references](https://github.com/jc-doyle/cmp-pandoc-references): Pandoc + Markdown references / bibliography entries
+  - Similar: `cmp_pandoc` - [aspeddro/cmp-pandoc.nvim](https://github.com/aspeddro/cmp-pandoc.nvim)
+- `treesitter` - [ray-x/cmp-treesitter](https://github.com/ray-x/cmp-treesitter): Treesitter nodes
+- `vim-dadbod-completion` - [kristijanhusak/vim-dadbod-completion](https://github.com/kristijanhusak/vim-dadbod-completion): database tables using vim-dadbod
+- `vimwiki-tags` - [pontusk/cmp-vimwiki-tags](https://github.com/pontusk/cmp-vimwiki-tags)
