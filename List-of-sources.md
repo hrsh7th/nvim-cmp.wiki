@@ -41,6 +41,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 ## Shell
 - `fish` - [mtoohey31/cmp-fish](https://github.com/mtoohey31/cmp-fish): Fish shell
 - `zsh` - [tamago324/cmp-zsh](https://github.com/tamago324/cmp-zsh): Zsh shell
+- `tmux` - [https://github.com/andersevenrud/cmp-tmux]: Tmux
 
 ## Dependencies
 - `crates` - [Saecki/crates.nvim](https://github.com/Saecki/crates.nvim): crates.io dependencies
