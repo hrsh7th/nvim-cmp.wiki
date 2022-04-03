@@ -1,6 +1,6 @@
 Here is a list of available source plugins. Within each category, they are sorted alphabetically by the name of the source.
 
-Do you miss a specific plugin? Feel free to add it to the list by editing this Wiki page!
+Do you miss a specific plugin? Feel free to add it to the list by editing this Wiki page (please add it in alphabetical order for consistency)!
 
 ## Snippets
 - `luasnip` - [saadparwaiz1/cmp_luasnip](https://github.com/saadparwaiz1/cmp_luasnip)
@@ -51,6 +51,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `cmp-clippy` - [vappolinario/cmp-clippy](https://github.com/vappolinario/cmp-clippy): VSCode Clippy extension
 - `cmp_tabnine` - [tzachar/cmp-tabnine](https://github.com/tzachar/cmp-tabnine)
 - `copilot` - [hrsh7th/cmp-copilot](https://github.com/hrsh7th/cmp-copilot): suggestions from copilot.vim
+- `ctags` - [quangnguyen30192/cmp-nvim-tags](https://github.com/quangnguyen30192/cmp-nvim-tags)
 - `emoji` - [hrsh7th/cmp-emoji](https://github.com/hrsh7th/cmp-emoji): Markdown emojis
 - `greek` - [max397574/cmp-greek](https://github.com/max397574/cmp-greek): Greek letters
 - `latex_symbols` - [kdheepak/cmp-latex-symbols](https://github.com/kdheepak/cmp-latex-symbols)
@@ -62,4 +63,3 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `treesitter` - [ray-x/cmp-treesitter](https://github.com/ray-x/cmp-treesitter): Treesitter nodes
 - `vim-dadbod-completion` - [kristijanhusak/vim-dadbod-completion](https://github.com/kristijanhusak/vim-dadbod-completion): database tables using vim-dadbod
 - `vimwiki-tags` - [pontusk/cmp-vimwiki-tags](https://github.com/pontusk/cmp-vimwiki-tags)
-- `ctags` - [quangnguyen30192/cmp-nvim-tags](https://github.com/quangnguyen30192/cmp-nvim-tags)
