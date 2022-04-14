@@ -28,6 +28,18 @@ The above config results in the following:
 
 ![Peek 2022-01-14 13-30](https://user-images.githubusercontent.com/4946827/149509010-9e1af916-bb4f-4a07-b7ce-e4fefc691c1c.gif)
 
+# Custom Menu Direction
+
+By default, the custom completion menu's order is top-down; The highest scoring entry appears at the top of the menu. However, when in cmdline mode, or when the cursor is near the bottom of the screen, and the menu opens *above* the cursor, it sometimes can be preferable if the menu used a bottom down approach. Consider the following example:
+![Peek](https://user-images.githubusercontent.com/4946827/160830982-0b31c17e-9162-4d39-a224-286ef6b67a0b.gif)
+
+To enable this behavior, use something like the following:
+```lua
+view = {                                                        
+  entries = {name = 'custom', selection_order = 'near_cursor' } 
+},                                                               
+```
+
 # Basic Customisations
 
 You can display the fancy icons to completion-menu with [lspkind-nvim](https://github.com/onsails/lspkind-nvim).
