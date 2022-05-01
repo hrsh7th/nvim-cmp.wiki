@@ -64,3 +64,4 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `treesitter` - [ray-x/cmp-treesitter](https://github.com/ray-x/cmp-treesitter): Treesitter nodes
 - `vim-dadbod-completion` - [kristijanhusak/vim-dadbod-completion](https://github.com/kristijanhusak/vim-dadbod-completion): database tables using vim-dadbod
 - `vimwiki-tags` - [pontusk/cmp-vimwiki-tags](https://github.com/pontusk/cmp-vimwiki-tags)
+- `nvim-dap` - [rcarriga/cmp-dap](https://github.com/rcarriga/cmp-dap)
