@@ -60,7 +60,7 @@ You can optionally append `mode = "symbol_text"` or `mode = "text_symbol"` into 
 
 To display the source of the completion items, add `menu` and put the source names in the table.
 
-```diff
+```lua
 formatting = {
   format = lspkind.cmp_format({
     mode = "symbol_text",
