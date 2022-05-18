@@ -65,3 +65,4 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `vim-dadbod-completion` - [kristijanhusak/vim-dadbod-completion](https://github.com/kristijanhusak/vim-dadbod-completion): database tables using vim-dadbod
 - `vimwiki-tags` - [pontusk/cmp-vimwiki-tags](https://github.com/pontusk/cmp-vimwiki-tags)
 - `nvim-dap` - [rcarriga/cmp-dap](https://github.com/rcarriga/cmp-dap)
+- `cmp-doxygen` - [paopaol/cmp-doxygen](https://github.com/paopaol/cmp-doxygen)
