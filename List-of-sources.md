@@ -66,3 +66,4 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `vimwiki-tags` - [pontusk/cmp-vimwiki-tags](https://github.com/pontusk/cmp-vimwiki-tags)
 - `nvim-dap` - [rcarriga/cmp-dap](https://github.com/rcarriga/cmp-dap)
 - `cmp-doxygen` - [paopaol/cmp-doxygen](https://github.com/paopaol/cmp-doxygen)
+- `Universal Ctags` - [delphinus/cmp-ctags](https://github.com/delphinus/cmp-ctags)
