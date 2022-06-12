@@ -29,7 +29,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 ## Git
 - `git` - [petertriho/cmp-git](https://github.com/petertriho/cmp-git): Git commits, github/gitlab issues, merge/pull requests, mentions, etc.
 - `conventionalcommits` - [davidsierradz/cmp-conventionalcommits](https://github.com/davidsierradz/cmp-conventionalcommits): Conventional Commits keywords (e.g. 'feat' / 'chore')
-- `commit` - [Dosx001/cmp-commit](https://github.com/Dosx001/cmp-commit): File names inside git repo. Custom word list and abbreviat;ons per repo.
+- `commit` - [Dosx001/cmp-commit](https://github.com/Dosx001/cmp-commit): File names inside git repo. Custom word list and abbreviations per repo.
 
 ## Command line
 - `cmdline` - [hrsh7th/cmp-cmdline](https://github.com/hrsh7th/cmp-cmdline): command line suggestions
