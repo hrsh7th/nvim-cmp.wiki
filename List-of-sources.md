@@ -69,3 +69,4 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `nvim-dap` - [rcarriga/cmp-dap](https://github.com/rcarriga/cmp-dap)
 - `cmp-doxygen` - [paopaol/cmp-doxygen](https://github.com/paopaol/cmp-doxygen)
 - `Universal Ctags` - [delphinus/cmp-ctags](https://github.com/delphinus/cmp-ctags)
+- `cmp-plugins` - [KadoBOT/cmp-plugins](https://github.com/KadoBOT/cmp-plugins): Neovim plugins
