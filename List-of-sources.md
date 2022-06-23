@@ -70,3 +70,4 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `cmp-doxygen` - [paopaol/cmp-doxygen](https://github.com/paopaol/cmp-doxygen)
 - `Universal Ctags` - [delphinus/cmp-ctags](https://github.com/delphinus/cmp-ctags)
 - `cmp-plugins` - [KadoBOT/cmp-plugins](https://github.com/KadoBOT/cmp-plugins): Neovim plugins
+- `crispgm/cmp-beancount` - [crispgm/cmp-beancount](https://github.com/crispgm/cmp-beancount): Beancount accounts
