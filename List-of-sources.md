@@ -50,10 +50,14 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `npm` - [David-Kunz/cmp-npm](https://github.com/David-Kunz/cmp-npm): npm packages and versions
 
 ## Miscellaneous
+- `beancount` - [crispgm/cmp-beancount](https://github.com/crispgm/cmp-beancount): Beancount accounts
 - `cmp-clippy` - [vappolinario/cmp-clippy](https://github.com/vappolinario/cmp-clippy): VSCode Clippy extension
 - `cmp_tabnine` - [tzachar/cmp-tabnine](https://github.com/tzachar/cmp-tabnine)
 - `copilot` - [hrsh7th/cmp-copilot](https://github.com/hrsh7th/cmp-copilot): suggestions from copilot.vim
-- `ctags` - [quangnguyen30192/cmp-nvim-tags](https://github.com/quangnguyen30192/cmp-nvim-tags)
+- `ctags` - [delphinus/cmp-ctags](https://github.com/delphinus/cmp-ctags)
+  - Similar: `ctags` - [quangnguyen30192/cmp-nvim-tags](https://github.com/quangnguyen30192/cmp-nvim-tags)
+- `dap` - [rcarriga/cmp-dap](https://github.com/rcarriga/cmp-dap)
+- `doxygen` - [paopaol/cmp-doxygen](https://github.com/paopaol/cmp-doxygen)
 - `emoji` - [hrsh7th/cmp-emoji](https://github.com/hrsh7th/cmp-emoji): Markdown emojis
 - `events` - [XXiaoA/cmp-events](https://github.com/XXiaoA/cmp-events): vim events  !!!BAD URL!!!
 - `greek` - [max397574/cmp-greek](https://github.com/max397574/cmp-greek): Greek letters
@@ -63,11 +67,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `orgmode` - [nvim-orgmode/orgmode](https://github.com/nvim-orgmode/orgmode)
 - `pandoc_references` - [jc-doyle/cmp-pandoc-references](https://github.com/jc-doyle/cmp-pandoc-references): Pandoc + Markdown references / bibliography entries
   - Similar: `cmp_pandoc` - [aspeddro/cmp-pandoc.nvim](https://github.com/aspeddro/cmp-pandoc.nvim)
+- `plugins` - [KadoBOT/cmp-plugins](https://github.com/KadoBOT/cmp-plugins): Neovim plugins
 - `treesitter` - [ray-x/cmp-treesitter](https://github.com/ray-x/cmp-treesitter): Treesitter nodes
 - `vim-dadbod-completion` - [kristijanhusak/vim-dadbod-completion](https://github.com/kristijanhusak/vim-dadbod-completion): database tables using vim-dadbod
 - `vimwiki-tags` - [pontusk/cmp-vimwiki-tags](https://github.com/pontusk/cmp-vimwiki-tags)
-- `nvim-dap` - [rcarriga/cmp-dap](https://github.com/rcarriga/cmp-dap)
-- `cmp-doxygen` - [paopaol/cmp-doxygen](https://github.com/paopaol/cmp-doxygen)
-- `Universal Ctags` - [delphinus/cmp-ctags](https://github.com/delphinus/cmp-ctags)
-- `cmp-plugins` - [KadoBOT/cmp-plugins](https://github.com/KadoBOT/cmp-plugins): Neovim plugins
-- `crispgm/cmp-beancount` - [crispgm/cmp-beancount](https://github.com/crispgm/cmp-beancount): Beancount accounts
