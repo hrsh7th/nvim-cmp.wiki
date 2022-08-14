@@ -376,7 +376,7 @@ cmp.setup {
 }
 ```
 
-### Intellij-like mapping
+## Intellij-like mapping
 
 - If no completion is selected, insert the first one in the list.
 - If a completion is selected, insert this one.
