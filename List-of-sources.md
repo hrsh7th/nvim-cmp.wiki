@@ -72,3 +72,4 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `vim-dadbod-completion` - [kristijanhusak/vim-dadbod-completion](https://github.com/kristijanhusak/vim-dadbod-completion): database tables using vim-dadbod
 - `vimwiki-tags` - [pontusk/cmp-vimwiki-tags](https://github.com/pontusk/cmp-vimwiki-tags)
 - `lbdb` - [codybuell/cmp-lbdb](https://github.com/codybuell/cmp-lbdb)
+- `fonts` - [amarakon/nvim-cmp-fonts](https://github.com/amarakon/nvim-cmp-fonts): Fonts installed on the system
