@@ -26,7 +26,7 @@ cmp.setup {
 
 nvim-cmp has a programmatic API. So you can manage the completion behavior by yourself.
 
-See https://github.com/hrsh7th/nvim-cmp/issues/519#issuecomment-969674104
+See https://github.com/hrsh7th/nvim-cmp/issues/519#issuecomment-1091109258
 
 ### Disabling completion in certain contexts, such as comments
 
