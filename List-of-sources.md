@@ -62,6 +62,8 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `emoji` - [hrsh7th/cmp-emoji](https://github.com/hrsh7th/cmp-emoji): Markdown emojis
 - `greek` - [max397574/cmp-greek](https://github.com/max397574/cmp-greek): Greek letters
 - `latex_symbols` - [kdheepak/cmp-latex-symbols](https://github.com/kdheepak/cmp-latex-symbols)
+  - Similar: [amarakon/nvim-cmp-lua-latex-symbols](https://github.com/amarakon/nvim-cmp-lua-latex-symbols)
+    - This plugin is written completely in Lua, whereas cmp-latex-symbols is written in Lua and Julia.
 - `look` - [octaltree/cmp-look](https://github.com/octaltree/cmp-look): Linux look command
 - `nvim_lua` - [hrsh7th/cmp-nvim-lua](https://github.com/hrsh7th/cmp-nvim-lua): Neovim's Lua API
 - `orgmode` - [nvim-orgmode/orgmode](https://github.com/nvim-orgmode/orgmode)
