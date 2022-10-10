@@ -11,6 +11,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 
 ## Buffer / Vim-builtin functionality
 - `buffer` - [hrsh7th/cmp-buffer](https://github.com/hrsh7th/cmp-buffer)
+- `buffer-lines` - [amarakon/nvim-cmp-buffer-lines](https://github.com/amarakon/nvim-cmp-buffer-lines)
 - `calc` - [hrsh7th/cmp-calc](https://github.com/hrsh7th/cmp-calc): evaluating mathematical expressions
 - `dictionary` - [uga-rosa/cmp-dictionary](https://github.com/uga-rosa/cmp-dictionary)
 - `digraphs` - [dmitmel/cmp-digraphs](https://github.com/dmitmel/cmp-digraphs): Vim digraphs
