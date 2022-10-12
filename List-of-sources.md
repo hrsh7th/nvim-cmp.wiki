@@ -61,6 +61,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `dap` - [rcarriga/cmp-dap](https://github.com/rcarriga/cmp-dap)
 - `doxygen` - [paopaol/cmp-doxygen](https://github.com/paopaol/cmp-doxygen)
 - `emoji` - [hrsh7th/cmp-emoji](https://github.com/hrsh7th/cmp-emoji): Markdown emojis
+- `nerdfont` – [chrisgrieser/cmp-nerdfont](https://github.com/chrisgrieser/cmp-nerdfont): Nerdfont icons
 - `greek` - [max397574/cmp-greek](https://github.com/max397574/cmp-greek): Greek letters
 - `latex_symbols` - [kdheepak/cmp-latex-symbols](https://github.com/kdheepak/cmp-latex-symbols)
   - Similar: [amarakon/nvim-cmp-lua-latex-symbols](https://github.com/amarakon/nvim-cmp-lua-latex-symbols)
