@@ -53,6 +53,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 ## Miscellaneous
 - `beancount` - [crispgm/cmp-beancount](https://github.com/crispgm/cmp-beancount): Beancount accounts
 - `cmp-clippy` - [vappolinario/cmp-clippy](https://github.com/vappolinario/cmp-clippy): VSCode Clippy extension
+- `cmp-color-names` - [nat-418/cmp-color-names.nvim](https://github.com/nat-418/cmp-color-names.nvim): X11 / web color names
 - `cmp_tabnine` - [tzachar/cmp-tabnine](https://github.com/tzachar/cmp-tabnine)
 - `cmp-tw2css` - [jcha0713/cmp-tw2css](https://github.com/jcha0713/cmp-tw2css): tailwindcss to pure css
 - `copilot` - [hrsh7th/cmp-copilot](https://github.com/hrsh7th/cmp-copilot): suggestions from copilot.vim
