@@ -79,3 +79,4 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `lbdb` - [codybuell/cmp-lbdb](https://github.com/codybuell/cmp-lbdb)
 - `fonts` - [amarakon/nvim-cmp-fonts](https://github.com/amarakon/nvim-cmp-fonts): fonts installed on the system
 - `sonicpi` - [magicmonty/sonicpi.nvim](https://github.com/magicmonty/sonicpi.nvim): Neovim plugin for [Sonic Pi](https://sonic-pi.net) with cmp support
+- `dynamic` - [uga-rosa/cmp-dynamic](https://github.com/uga-rosa/cmp-dynamic): Source of nvim-cmp to dynamically generate candidates using Lua functions.
