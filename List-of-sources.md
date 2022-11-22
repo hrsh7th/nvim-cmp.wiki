@@ -77,6 +77,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `treesitter` - [ray-x/cmp-treesitter](https://github.com/ray-x/cmp-treesitter): Treesitter nodes
 - `vim-dadbod-completion` - [kristijanhusak/vim-dadbod-completion](https://github.com/kristijanhusak/vim-dadbod-completion): database tables using vim-dadbod
 - `vimwiki-tags` - [pontusk/cmp-vimwiki-tags](https://github.com/pontusk/cmp-vimwiki-tags)
+- `vlime` - [HiPhish/nvim-cmp-vlime](https://github.com/HiPhish/nvim-cmp-vlime): Common Lisp completion powered by [Vlime](https://github.com/vlime/vlime)
 - `lbdb` - [codybuell/cmp-lbdb](https://github.com/codybuell/cmp-lbdb)
 - `fonts` - [amarakon/nvim-cmp-fonts](https://github.com/amarakon/nvim-cmp-fonts): fonts installed on the system
 - `sonicpi` - [magicmonty/sonicpi.nvim](https://github.com/magicmonty/sonicpi.nvim): Neovim plugin for [Sonic Pi](https://sonic-pi.net) with cmp support
