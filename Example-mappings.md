@@ -6,6 +6,7 @@ You can use the following examples.
 
 ```lua
 local has_words_before = function()
+  unpack = unpack or table.unpack
   local line, col = unpack(vim.api.nvim_win_get_cursor(0))
   return col ~= 0 and vim.api.nvim_buf_get_lines(0, line - 1, line, true)[1]:sub(col, col):match("%s") == nil
 end
@@ -56,6 +57,7 @@ cmp.setup {
 
 ```lua
 local has_words_before = function()
+  unpack = unpack or table.unpack
   local line, col = unpack(vim.api.nvim_win_get_cursor(0))
   return col ~= 0 and vim.api.nvim_buf_get_lines(0, line - 1, line, true)[1]:sub(col, col):match("%s") == nil
 end
@@ -103,6 +105,7 @@ cmp.setup({
 
 ```lua
 local has_words_before = function()
+  unpack = unpack or table.unpack
   local line, col = unpack(vim.api.nvim_win_get_cursor(0))
   return col ~= 0 and vim.api.nvim_buf_get_lines(0, line - 1, line, true)[1]:sub(col, col):match("%s") == nil
 end
@@ -311,6 +314,7 @@ Snippets don't expand with `<Tab>` in this config. Use `<C-Space>`.
 ```lua
 
 local has_words_before = function()
+  unpack = unpack or table.unpack
   local line, col = unpack(vim.api.nvim_win_get_cursor(0))
   return col ~= 0 and vim.api.nvim_buf_get_lines(0, line - 1, line, true)[1]:sub(col, col):match('%s') == nil
 end
@@ -353,6 +357,7 @@ cmp.setup {
     -- We recommend using *actual* snippet engine.
     -- It's a simple implementation so it might not work in some of the cases.
     expand = function(args)
+      unpack = unpack or table.unpack
       local line_num, col = unpack(vim.api.nvim_win_get_cursor(0))
       local line_text = vim.api.nvim_buf_get_lines(0, line_num - 1, line_num, true)[1]
       local indent = string.match(line_text, '^%s*')
