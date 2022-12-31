@@ -57,7 +57,8 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `cmp_tabnine` - [tzachar/cmp-tabnine](https://github.com/tzachar/cmp-tabnine)
 - `cmp-tw2css` - [jcha0713/cmp-tw2css](https://github.com/jcha0713/cmp-tw2css): tailwindcss to pure css
 - `color_names` - [nat-418/cmp-color-names.nvim](https://github.com/nat-418/cmp-color-names.nvim): X11 / web color names
-- `copilot` - [hrsh7th/cmp-copilot](https://github.com/hrsh7th/cmp-copilot): suggestions from copilot.vim
+- `copilot.vim` - [hrsh7th/cmp-copilot](https://github.com/hrsh7th/cmp-copilot): suggestions from [copilot.vim](https://github.com/github/copilot.vim)
+- `copilot.nvim` - [zbirenbaum/copilot-cmp](https://github.com/zbirenbaum/copilot-cmp): suggestions from [copilot.lua](https://github.com/zbirenbaum/copilot.lua)
 - `ctags` - [delphinus/cmp-ctags](https://github.com/delphinus/cmp-ctags)
   - Similar: `ctags` - [quangnguyen30192/cmp-nvim-tags](https://github.com/quangnguyen30192/cmp-nvim-tags)
 - `dap` - [rcarriga/cmp-dap](https://github.com/rcarriga/cmp-dap)
