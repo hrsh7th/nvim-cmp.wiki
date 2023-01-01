@@ -9,6 +9,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `snippy` - [dcampos/cmp-snippy](https://github.com/dcampos/cmp-snippy)
 - `ultisnips` - [quangnguyen30192/cmp-nvim-ultisnips](https://github.com/quangnguyen30192/cmp-nvim-ultisnips)
 - `vsnip` - [hrsh7th/cmp-vsnip](https://github.com/hrsh7th/cmp-vsnip)
+- `tsnip` - [kento-ogata/tsnip.nvim](https://github.com/kento-ogata/cmp-tsnip)
 
 ## Buffer / Vim-builtin functionality
 - `buffer` - [hrsh7th/cmp-buffer](https://github.com/hrsh7th/cmp-buffer)
