@@ -16,7 +16,7 @@ cmp.setup {
           return vim_item
         end
       end
-      return lspkind.cmp_format({ with_text = false })(entry, vim_item)
+      return require('lspkind').cmp_format({ with_text = false })(entry, vim_item)
     end
   }
 }
