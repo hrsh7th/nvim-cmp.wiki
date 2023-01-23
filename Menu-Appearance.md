@@ -187,6 +187,27 @@ With the official [vs code codicons](https://microsoft.github.io/vscode-codicons
 
 (These colors are now included in `tomasiser/vim-code-dark`)
 
+# Show devicons as kind field.
+
+Requirements: nvim-web-devicons and path source.
+
+```lua
+cmp.setup {
+  formatting = {
+    format = function(entry, vim_item)
+      if vim.tbl_contains({ 'path' }, entry.source.name) then
+        local icon, hl_group = require('nvim-web-devicons').get_icon(entry:get_completion_item().label)
+        if icon then
+          vim_item.kind = icon
+          vim_item.kind_hl_group = hl_group
+          return vim_item
+        end
+      end
+      return require('lspkind').cmp_format({ with_text = false })(entry, vim_item)
+    end
+  }
+}
+
 # How to add Visual Studio Code Codicons to the Menu
 
 You can obtain the `codicons.ttf` file by following [this link.](https://github.com/microsoft/vscode-codicons/raw/main/dist/codicon.ttf) (required for the icons to show properly.)
