@@ -207,6 +207,9 @@ cmp.setup {
     end
   }
 }
+```
+
+
 
 # How to add Visual Studio Code Codicons to the Menu
 
