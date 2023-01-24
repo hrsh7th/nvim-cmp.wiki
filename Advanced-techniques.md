@@ -1,7 +1,5 @@
 This page contains advanced techniques.
 
-```
-
 ### Managing completion timing completely
 
 nvim-cmp has a programmatic API. So you can manage the completion behavior by yourself.
