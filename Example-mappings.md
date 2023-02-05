@@ -3,6 +3,8 @@ You can use the following examples.
 ## Super-Tab like mapping
 
 ### vim-vsnip
+<details>
+<summary>Show config</summary>
 
 ```lua
 local has_words_before = function()
@@ -52,8 +54,12 @@ cmp.setup {
 
 }
 ```
+</details>
 
 ### luasnip
+
+<details>
+<summary>Show config</summary>
 
 ```lua
 local has_words_before = function()
@@ -103,7 +109,13 @@ cmp.setup({
   -- ... Your other configuration ...
 })
 ```
+
+</details>
+
 ### nvim-snippy
+
+<details>
+<summary>Show config</summary>
 
 ```lua
 local has_words_before = function()
@@ -152,6 +164,8 @@ cmp.setup({
   -- ... Your other configuration ...
 })
 ```
+</details>
+
 ### Ultisnips + cmp-cmdline
 
  - `i_(S-)Tab` when completion menu is visible insert next/prev entry, else jump to next/prev snippet tag
@@ -160,6 +174,9 @@ cmp.setup({
  - `c_CR` when completion menu is visible select completion only, don't accept line, else `<CR>` (accept line)
  - `i_CTRL_n/p` when completion menu is visible, select next/prev completion item, else `<C-n>`/`<C-p>`
  - `c_CTRL_n/p` when completion menu is visible, select next/prev completion item, else filter history (`<Up>`, `<Down>`)
+
+<details>
+<summary>Show config</summary>
 
 ```lua
 -- within packer init {{{
@@ -308,10 +325,14 @@ cmp.setup.cmdline(':', {
     })
 })
 ```
+</details>
 
 ### No snippet plugin
 
 Snippets don't expand with `<Tab>` in this config. Use `<C-Space>`.
+
+<details>
+<summary>Show config</summary>
 
 ```lua
 
@@ -381,12 +402,17 @@ cmp.setup {
 
   -- ... Your other configuration ...
 }
+
 ```
+</details>
 
 ## Intellij-like mapping
 
 - If no completion is selected, insert the first one in the list.
 - If a completion is selected, insert this one.
+
+<details>
+<summary>Show config</summary>
 
 ```lua
 local cmp = require("cmp")
@@ -411,3 +437,4 @@ cmp.setup({
   }
 })
 ```
+</details>
