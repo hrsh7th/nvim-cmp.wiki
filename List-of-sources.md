@@ -48,6 +48,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `fish` - [mtoohey31/cmp-fish](https://github.com/mtoohey31/cmp-fish): Fish shell
 - `tmux` - [andersevenrud/cmp-tmux](https://github.com/andersevenrud/cmp-tmux): Tmux
 - `zsh` - [tamago324/cmp-zsh](https://github.com/tamago324/cmp-zsh): Zsh shell
+- `kitty` - [garyhurtz/cmp_kitty](https://github.com/garyhurtz/cmp_kitty): Kitty Terminal
 
 ## Dependencies
 - `crates` - [Saecki/crates.nvim](https://github.com/Saecki/crates.nvim): crates.io dependencies
@@ -55,7 +56,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 
 ## Miscellaneous
 - `beancount` - [crispgm/cmp-beancount](https://github.com/crispgm/cmp-beancount): Beancount accounts
-- `cmp_bulma` - [garyhurtz/cmp_bulma.nvim](https://github.com/garyhurtz/cmp_bulma.nvim): Bulma CSS class completions
+- `bulma` - [garyhurtz/cmp_bulma.nvim](https://github.com/garyhurtz/cmp_bulma.nvim): Bulma CSS class completions
 - `cmp-clippy` - [vappolinario/cmp-clippy](https://github.com/vappolinario/cmp-clippy): VSCode Clippy extension
 - `cmp_tabnine` - [tzachar/cmp-tabnine](https://github.com/tzachar/cmp-tabnine)
 - `cmp-tw2css` - [jcha0713/cmp-tw2css](https://github.com/jcha0713/cmp-tw2css): tailwindcss to pure css
