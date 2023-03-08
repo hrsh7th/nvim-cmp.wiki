@@ -438,3 +438,34 @@ cmp.setup({
 })
 ```
 </details>
+
+** Safely select entries with <CR>
+
+- If nothing is selected (including preselections) add a newline as usual.
+- If something has explicitly been selected by the user, select it.
+
+<details>
+<summary>Show config</summary>
+
+```lua
+local cmp = require("cmp")
+
+cmp.setup({
+  mapping = {
+    ...
+     ["<CR>"] = cmp.mapping({
+       i = function(fallback)
+         if cmp.visible() and cmp.get_active_entry() then
+           cmp.confirm({ behavior = cmp.ConfirmBehavior.Replace, select = false })
+         else
+           fallback()
+         end
+       end,
+       s = cmp.mapping.confirm({ select = true }),
+       c = cmp.mapping.confirm({ behavior = cmp.ConfirmBehavior.Replace, select = true }),
+     }),
+     ...
+  }
+})
+```
+</details>
