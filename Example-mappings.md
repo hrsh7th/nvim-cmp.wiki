@@ -439,7 +439,7 @@ cmp.setup({
 ```
 </details>
 
-** Safely select entries with <CR>
+## Safely select entries with <CR>
 
 - If nothing is selected (including preselections) add a newline as usual.
 - If something has explicitly been selected by the user, select it.
