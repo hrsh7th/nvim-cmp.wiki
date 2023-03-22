@@ -29,6 +29,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 
 ## Filesystem paths
 - `path` - [hrsh7th/cmp-path](https://github.com/hrsh7th/cmp-path): paths of files and folders
+- `async_path` - [FelipeLema/cmp-async-path](https://github.com/FelipeLema/cmp-async-path): same as `path`, but directories are read in a separate thread to avoid [neovim blocking when reading too many directory entries](https://github.com/hrsh7th/cmp-path/issues/55)
 
 ## Git
 - `git` - [petertriho/cmp-git](https://github.com/petertriho/cmp-git): Git commits, github/gitlab issues, merge/pull requests, mentions, etc.
