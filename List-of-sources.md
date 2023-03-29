@@ -4,7 +4,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 
 ## Snippets
 - `luasnip` - [saadparwaiz1/cmp_luasnip](https://github.com/saadparwaiz1/cmp_luasnip)
-- `luasnip-choice` - [doxnit/cmp-luasnip-choice](https://github.com/doxnit/cmp-luasnip-choice)
+- `luasnip-choice` - [L3MON4D3/cmp-luasnip-choice](https://github.com/L3MON4D3/cmp-luasnip-choice): forked from [doxnit/cmp-luasnip-choice](https://github.com/doxnit/cmp-luasnip-choice) due to issues
 - `neosnippet` - [notomo/cmp-neosnippet](https://github.com/notomo/cmp-neosnippet)
 - `snippy` - [dcampos/cmp-snippy](https://github.com/dcampos/cmp-snippy)
 - `ultisnips` - [quangnguyen30192/cmp-nvim-ultisnips](https://github.com/quangnguyen30192/cmp-nvim-ultisnips)
