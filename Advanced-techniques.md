@@ -26,6 +26,25 @@ cmp.setup({
 })
 ```
 
+### Disabling cmdline completion for certain commands, such as IncRename
+
+```lua
+cmp.setup.cmdline(':', {
+  sources = { --[[ your sources ]] },
+  enabled = function()
+    -- Set of commands where cmp will be disabled
+    local disabled = {
+        IncRename = true
+    }
+    -- Get first word of cmdline
+    local cmd = vim.fn.getcmdline():match("%S+")
+    -- Return true if cmd isn't disabled
+    -- else call/return cmp.close(), which returns false
+    return not disabled[cmd] or cmp.close()
+  end
+})
+```
+
 ### Add parentheses after selecting function or method item
 
 #### nvim-autopairs
