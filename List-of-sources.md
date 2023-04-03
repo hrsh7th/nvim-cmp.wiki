@@ -77,6 +77,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `look` - [octaltree/cmp-look](https://github.com/octaltree/cmp-look): Linux look command
 - `nvim_lua` - [hrsh7th/cmp-nvim-lua](https://github.com/hrsh7th/cmp-nvim-lua): Neovim's Lua API
 - `orgmode` - [nvim-orgmode/orgmode](https://github.com/nvim-orgmode/orgmode)
+- `otter.nvim` - [jmbuhr/otter.nvim](https://github.com/jmbuhr/otter.nvim): completion for injected languages based on synced buffers
 - `pandoc_references` - [jc-doyle/cmp-pandoc-references](https://github.com/jc-doyle/cmp-pandoc-references): Pandoc + Markdown references / bibliography entries
   - Similar: `cmp_pandoc` - [aspeddro/cmp-pandoc.nvim](https://github.com/aspeddro/cmp-pandoc.nvim)
 - `plugins` - [KadoBOT/cmp-plugins](https://github.com/KadoBOT/cmp-plugins): Neovim plugins
