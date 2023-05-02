@@ -67,6 +67,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `ctags` - [delphinus/cmp-ctags](https://github.com/delphinus/cmp-ctags)
   - Similar: `ctags` - [quangnguyen30192/cmp-nvim-tags](https://github.com/quangnguyen30192/cmp-nvim-tags)
 - `dap` - [rcarriga/cmp-dap](https://github.com/rcarriga/cmp-dap)
+- `diag-codes` - [JMarkin/cmp-diag-codes](https://github.com/JMarkin/cmp-diag-codes): lsp diagnostic codes
 - `doxygen` - [paopaol/cmp-doxygen](https://github.com/paopaol/cmp-doxygen)
 - `emoji` - [hrsh7th/cmp-emoji](https://github.com/hrsh7th/cmp-emoji): Markdown emojis
 - `nerdfont` – [chrisgrieser/cmp-nerdfont](https://github.com/chrisgrieser/cmp-nerdfont): Nerdfont icons
