@@ -57,6 +57,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 
 ## Miscellaneous
 - `beancount` - [crispgm/cmp-beancount](https://github.com/crispgm/cmp-beancount): Beancount accounts
+-  `cmp_bootstrap` - [Jezda1337/cmp_bootstrap](https://github.com/Jezda1337/cmp_bootstrap): Bootstrap CSS class completion
 - `bulma` - [garyhurtz/cmp_bulma.nvim](https://github.com/garyhurtz/cmp_bulma.nvim): Bulma CSS class completions
 - `cmp-ai` - [tzachar/cmp-ai](https://github.com/tzachar/cmp-ai): Any AI completion/chat to cmp
 - `cmp-clippy` - [vappolinario/cmp-clippy](https://github.com/vappolinario/cmp-clippy): VSCode Clippy extension
