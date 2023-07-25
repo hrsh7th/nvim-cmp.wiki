@@ -73,7 +73,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 -  `cmp_bootstrap` - [Jezda1337/cmp_bootstrap](https://github.com/Jezda1337/cmp_bootstrap): Bootstrap CSS class completion
 - `bulma` - [garyhurtz/cmp_bulma.nvim](https://github.com/garyhurtz/cmp_bulma.nvim): Bulma CSS class completions
 - `fonts` - [amarakon/nvim-cmp-fonts](https://github.com/amarakon/nvim-cmp-fonts): fonts installed on the system
-- `scss variables` - [cmp-scss](https://github.com/mmolhoek/cmp-scss): scss variable auto completi- `scss variables` 
+- `scss variables` - [cmp-scss](https://github.com/mmolhoek/cmp-scss): scss variable auto completion 
 - `sass-variables` - [pontusk/cmp-sass-variables](https://github.com/pontusk/cmp-sass-variables) Sass variables completion
 
 ## Dependencies
