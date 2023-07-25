@@ -26,6 +26,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `nvim_lsp_document_symbol` - [hrsh7th/cmp-nvim-lsp-document-symbol](https://github.com/hrsh7th/cmp-nvim-lsp-document-symbol)
 - `nvim_lsp_signature_help` - [hrsh7th/cmp-nvim-lsp-signature-help](https://github.com/hrsh7th/cmp-nvim-lsp-signature-help)
 - `vim_lsp` - [dmitmel/cmp-vim-lsp](https://github.com/dmitmel/cmp-vim-lsp)
+- `diag-codes` - [JMarkin/cmp-diag-codes](https://github.com/JMarkin/cmp-diag-codes): lsp diagnostic codes
 
 ## Filesystem paths
 - `path` - [hrsh7th/cmp-path](https://github.com/hrsh7th/cmp-path): paths of files and folders
@@ -51,48 +52,57 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `zsh` - [tamago324/cmp-zsh](https://github.com/tamago324/cmp-zsh): Zsh shell
 - `kitty` - [garyhurtz/cmp_kitty](https://github.com/garyhurtz/cmp_kitty): Kitty Terminal
 
-## Dependencies
-- `crates` - [Saecki/crates.nvim](https://github.com/Saecki/crates.nvim): crates.io dependencies
-- `npm` - [David-Kunz/cmp-npm](https://github.com/David-Kunz/cmp-npm): npm packages and versions
-
-## Miscellaneous
-- `beancount` - [crispgm/cmp-beancount](https://github.com/crispgm/cmp-beancount): Beancount accounts
--  `cmp_bootstrap` - [Jezda1337/cmp_bootstrap](https://github.com/Jezda1337/cmp_bootstrap): Bootstrap CSS class completion
-- `bulma` - [garyhurtz/cmp_bulma.nvim](https://github.com/garyhurtz/cmp_bulma.nvim): Bulma CSS class completions
-- `cmp-ai` - [tzachar/cmp-ai](https://github.com/tzachar/cmp-ai): Any AI completion/chat to cmp
-- `cmp-clippy` - [vappolinario/cmp-clippy](https://github.com/vappolinario/cmp-clippy): VSCode Clippy extension
-- `cmp_tabnine` - [tzachar/cmp-tabnine](https://github.com/tzachar/cmp-tabnine)
-- `cmp-tw2css` - [jcha0713/cmp-tw2css](https://github.com/jcha0713/cmp-tw2css): tailwindcss to pure css
-- `color_names` - [nat-418/cmp-color-names.nvim](https://github.com/nat-418/cmp-color-names.nvim): X11 / web color names
-- `copilot.vim` - [hrsh7th/cmp-copilot](https://github.com/hrsh7th/cmp-copilot): suggestions from [copilot.vim](https://github.com/github/copilot.vim)
-- `copilot.lua` - [zbirenbaum/copilot-cmp](https://github.com/zbirenbaum/copilot-cmp): suggestions from [copilot.lua](https://github.com/zbirenbaum/copilot.lua)
-- `ctags` - [delphinus/cmp-ctags](https://github.com/delphinus/cmp-ctags)
-  - Similar: `ctags` - [quangnguyen30192/cmp-nvim-tags](https://github.com/quangnguyen30192/cmp-nvim-tags)
-- `dap` - [rcarriga/cmp-dap](https://github.com/rcarriga/cmp-dap)
-- `diag-codes` - [JMarkin/cmp-diag-codes](https://github.com/JMarkin/cmp-diag-codes): lsp diagnostic codes
-- `doxygen` - [paopaol/cmp-doxygen](https://github.com/paopaol/cmp-doxygen)
+## Icons, Symbols, and Emojis
 - `emoji` - [hrsh7th/cmp-emoji](https://github.com/hrsh7th/cmp-emoji): Markdown emojis
 - `nerdfont` – [chrisgrieser/cmp-nerdfont](https://github.com/chrisgrieser/cmp-nerdfont): Nerdfont icons
 - `greek` - [max397574/cmp-greek](https://github.com/max397574/cmp-greek): Greek letters
 - `latex_symbols` - [kdheepak/cmp-latex-symbols](https://github.com/kdheepak/cmp-latex-symbols)
-  - Similar: [amarakon/nvim-cmp-lua-latex-symbols](https://github.com/amarakon/nvim-cmp-lua-latex-symbols)
-    - This plugin is written completely in Lua, whereas cmp-latex-symbols is written in Lua and Julia.
+- Similar: [amarakon/nvim-cmp-lua-latex-symbols](https://github.com/amarakon/nvim-cmp-lua-latex-symbols)  
+
+## AI
+- `cmp-ai` - [tzachar/cmp-ai](https://github.com/tzachar/cmp-ai): Any AI completion/chat to cmp
+- `cmp-clippy` - [vappolinario/cmp-clippy](https://github.com/vappolinario/cmp-clippy): VSCode Clippy extension
+- `cmp_tabnine` - [tzachar/cmp-tabnine](https://github.com/tzachar/cmp-tabnine)
+- `copilot.vim` - [hrsh7th/cmp-copilot](https://github.com/hrsh7th/cmp-copilot): suggestions from [copilot.vim](https://github.com/github/copilot.vim)
+- `copilot.lua` - [zbirenbaum/copilot-cmp](https://github.com/zbirenbaum/copilot-cmp): suggestions from [copilot.lua](https://github.com/zbirenbaum/copilot.lua)
+- `codeium.nvim` – [jcdickinson/codeium.nvim](https://github.com/jcdickinson/codeium.nvim): suggestions from [Codeium](https://codeium.com/)
+
+## CSS, Colors, and Font
+- `cmp-tw2css` - [jcha0713/cmp-tw2css](https://github.com/jcha0713/cmp-tw2css): tailwindcss to pure css
+- `color_names` - [nat-418/cmp-color-names.nvim](https://github.com/nat-418/cmp-color-names.nvim): X11 / web color names
+-  `cmp_bootstrap` - [Jezda1337/cmp_bootstrap](https://github.com/Jezda1337/cmp_bootstrap): Bootstrap CSS class completion
+- `bulma` - [garyhurtz/cmp_bulma.nvim](https://github.com/garyhurtz/cmp_bulma.nvim): Bulma CSS class completions
+- `fonts` - [amarakon/nvim-cmp-fonts](https://github.com/amarakon/nvim-cmp-fonts): fonts installed on the system
+- `fonts` - [amarakon/nvim-cmp-fonts](https://github.com/amarakon/nvim-cmp-fonts): fonts installed on the system
+- `scss variables` - [cmp-scss](https://github.com/mmolhoek/cmp-scss): scss variable auto completi- `scss variables` 
+- `sass-variables` - [pontusk/cmp-sass-variables](https://github.com/pontusk/cmp-sass-variables) Sass variables completion
+
+## Dependencies
+- `crates` - [Saecki/crates.nvim](https://github.com/Saecki/crates.nvim): crates.io dependencies
+- `npm` - [David-Kunz/cmp-npm](https://github.com/David-Kunz/cmp-npm): npm packages and versions
+
+## Note-Taking and (Academic) Writing
+- `orgmode` - [nvim-orgmode/orgmode](https://github.com/nvim-orgmode/orgmode)
+- `vimwiki-tags` - [pontusk/cmp-vimwiki-tags](https://github.com/pontusk/cmp-vimwiki-tags) Tags inside your VimWiki
+- [epwalsh/obsidian.nvim](https://github.com/epwalsh/obsidian.nvim)
+- `pandoc_references` - [jc-doyle/cmp-pandoc-references](https://github.com/jc-doyle/cmp-pandoc-references): Pandoc + Markdown references / bibliography entries
+- Similar: `cmp_pandoc` - [aspeddro/cmp-pandoc.nvim](https://github.com/aspeddro/cmp-pandoc.nvim)
+
+## Miscellaneous
+- `beancount` - [crispgm/cmp-beancount](https://github.com/crispgm/cmp-beancount): Beancount accounts
+- `ctags` - [delphinus/cmp-ctags](https://github.com/delphinus/cmp-ctags)
+  - Similar: `ctags` - [quangnguyen30192/cmp-nvim-tags](https://github.com/quangnguyen30192/cmp-nvim-tags)
+- `dap` - [rcarriga/cmp-dap](https://github.com/rcarriga/cmp-dap)
+- `doxygen` - [paopaol/cmp-doxygen](https://github.com/paopaol/cmp-doxygen)
 - `look` - [octaltree/cmp-look](https://github.com/octaltree/cmp-look): Linux look command
 - `nvim_lua` - [hrsh7th/cmp-nvim-lua](https://github.com/hrsh7th/cmp-nvim-lua): Neovim's Lua API
-- `orgmode` - [nvim-orgmode/orgmode](https://github.com/nvim-orgmode/orgmode)
 - `otter.nvim` - [jmbuhr/otter.nvim](https://github.com/jmbuhr/otter.nvim): completion for injected languages based on synced buffers
-- `pandoc_references` - [jc-doyle/cmp-pandoc-references](https://github.com/jc-doyle/cmp-pandoc-references): Pandoc + Markdown references / bibliography entries
-  - Similar: `cmp_pandoc` - [aspeddro/cmp-pandoc.nvim](https://github.com/aspeddro/cmp-pandoc.nvim)
 - `plugins` - [KadoBOT/cmp-plugins](https://github.com/KadoBOT/cmp-plugins): Neovim plugins
 - `treesitter` - [ray-x/cmp-treesitter](https://github.com/ray-x/cmp-treesitter): Treesitter nodes
 - `vim-dadbod-completion` - [kristijanhusak/vim-dadbod-completion](https://github.com/kristijanhusak/vim-dadbod-completion): database tables using vim-dadbod
-- `vimwiki-tags` - [pontusk/cmp-vimwiki-tags](https://github.com/pontusk/cmp-vimwiki-tags) Tags inside your VimWiki
 - `vlime` - [HiPhish/nvim-cmp-vlime](https://github.com/HiPhish/nvim-cmp-vlime): Common Lisp completion powered by [Vlime](https://github.com/vlime/vlime)
 - `lbdb` - [codybuell/cmp-lbdb](https://github.com/codybuell/cmp-lbdb)
-- `fonts` - [amarakon/nvim-cmp-fonts](https://github.com/amarakon/nvim-cmp-fonts): fonts installed on the system
-- `sass-variables` - [pontusk/cmp-sass-variables](https://github.com/pontusk/cmp-sass-variables) Sass variables completion
 - `sonicpi` - [magicmonty/sonicpi.nvim](https://github.com/magicmonty/sonicpi.nvim): Neovim plugin for [Sonic Pi](https://sonic-pi.net) with cmp support
 - `dynamic` - [uga-rosa/cmp-dynamic](https://github.com/uga-rosa/cmp-dynamic): Source of nvim-cmp to dynamically generate candidates using Lua functions.
 - `im` - [yehuohan/cmp-im](https://github.com/yehuohan/cmp-im): Input Method source for nvim-cmp to type, for example: Chinese words, within neovim.
 - `autohotkey` - [cmp-nvim-autohotkey](https://github.com/DasGandlaf/cmp-nvim-autohotkey): autohotkey functions and statements
-- `scss variables` - [cmp-scss](https://github.com/mmolhoek/cmp-scss): scss variable auto completion 
