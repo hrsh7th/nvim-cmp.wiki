@@ -161,7 +161,7 @@ cmp.setup {
         return vim_item
       else
         -- From lspkind
-        return lspkind.cmp_format()
+        return lspkind.cmp_format()(entry, vim_item)
       end
     end
 },
