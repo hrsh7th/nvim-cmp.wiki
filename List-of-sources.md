@@ -70,9 +70,10 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 ## CSS, Colors, and Font
 - `cmp-tw2css` - [jcha0713/cmp-tw2css](https://github.com/jcha0713/cmp-tw2css): tailwindcss to pure css
 - `color_names` - [nat-418/cmp-color-names.nvim](https://github.com/nat-418/cmp-color-names.nvim): X11 / web color names
--  `cmp_bootstrap` - [Jezda1337/cmp_bootstrap](https://github.com/Jezda1337/cmp_bootstrap): Bootstrap CSS class completion
+-  `cmp_bootstrap` - (**Deprecated**) [Jezda1337/cmp_bootstrap](https://github.com/Jezda1337/cmp_bootstrap): Bootstrap CSS class completion
 - `bulma` - [garyhurtz/cmp_bulma.nvim](https://github.com/garyhurtz/cmp_bulma.nvim): Bulma CSS class completions
 - `fonts` - [amarakon/nvim-cmp-fonts](https://github.com/amarakon/nvim-cmp-fonts): fonts installed on the system
+- `nvim-html-css` - [Jezda1337/nvim-html-css](https://github.com/Jezda1337/nvim-html-css): CSS Intellisense for HTML
 - `scss variables` - [cmp-scss](https://github.com/mmolhoek/cmp-scss): scss variable auto completion 
 - `sass-variables` - [pontusk/cmp-sass-variables](https://github.com/pontusk/cmp-sass-variables) Sass variables completion
 
