@@ -323,7 +323,8 @@ local custom_menu_icon = {
 
 ```
 Normally, completion results from CMP-calc are given the same icon for all Text-Completion, the above snippet would replace the icon with whichever you specify. 
-![image](https://github.com/hrsh7th/nvim-cmp/assets/61883659/48fc1870-a87f-4783-a526-06f08622fad8)
+
+![image](https://github.com/hrsh7th/nvim-cmp/assets/61883659/39c17fb9-21b9-4336-83bc-d3e781bb5001)
 
 
 # How to get types on the left, and offset the menu
