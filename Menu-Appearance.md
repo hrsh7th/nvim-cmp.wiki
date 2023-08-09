@@ -294,6 +294,36 @@ Alternatively, if you want to mimic VS Code's menu appearance you can use this s
     end,
   },
 ```
+# How to add custom Icons for any source
+Along with the icons specified with the kind_icons, it is possible to assign certain icons/symbols to specific sources that aren't listed in the kind_icons table, in the snippet below, I'll use [CMP-Calc](https://github.com/hrsh7th/cmp-calc) as an example.
+```lua
+  sources = cmp.config.sources({
+      --other sources
+      { name = "calc" },
+      --other sources
+```
+inside your formatting table, before setting your icons you can include a snippet like this
+```lua
+
+local custom_menu_icon = {
+        calc = " 󰃬 ",
+        --NOTE: requires a nerdfont to be rendered
+        --you could include other sources here as well
+      }
+      
+      if entry.source.name == "calc" then
+        -- Get the custom icon for 'calc' source
+        -- Replace the kind glyph with the custom icon
+        vim_item.kind = custom_menu_icon.calc
+      end
+      kind.menu = "    (" .. (strings[2] or "") .. ") "
+      return kind
+    end,
+  },
+
+```
+Normally, completion results from CMP-calc are given the same icon for all Text-Completion, the above snippet would replace the icon with whichever you specify. 
+![image](https://github.com/hrsh7th/nvim-cmp/assets/61883659/48fc1870-a87f-4783-a526-06f08622fad8)
 
 
 # How to get types on the left, and offset the menu
