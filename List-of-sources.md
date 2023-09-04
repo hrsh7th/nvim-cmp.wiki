@@ -13,6 +13,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 
 ## Buffer / Vim-builtin functionality
 - `buffer` - [hrsh7th/cmp-buffer](https://github.com/hrsh7th/cmp-buffer)
+- `bufname` - [rasulomaroff/cmp-bufname](https://github.com/rasulomaroff/cmp-bufname)
 - `buffer-lines` - [amarakon/nvim-cmp-buffer-lines](https://github.com/amarakon/nvim-cmp-buffer-lines)
 - `calc` - [hrsh7th/cmp-calc](https://github.com/hrsh7th/cmp-calc): evaluating mathematical expressions
 - `rpncalc` - [PhilRunninger/cmp-rpncalc](https://github.com/PhilRunninger/cmp-rpncalc/): evaluates Reverse Polish Notation mathematical expressions
