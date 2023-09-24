@@ -83,6 +83,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `npm` - [David-Kunz/cmp-npm](https://github.com/David-Kunz/cmp-npm): npm packages and versions
 
 ## Note-Taking and (Academic) Writing
+- `cmp-vimtex` - [micangl/cmp-vimtex](https://github.com/micangl/cmp-vimtex) Bespoke Vimtex support
 - `orgmode` - [nvim-orgmode/orgmode](https://github.com/nvim-orgmode/orgmode)
 - `vimwiki-tags` - [pontusk/cmp-vimwiki-tags](https://github.com/pontusk/cmp-vimwiki-tags) Tags inside your VimWiki
 - `obsidian.nvim` – [epwalsh/obsidian.nvim](https://github.com/epwalsh/obsidian.nvim)
