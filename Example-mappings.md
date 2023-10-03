@@ -1,5 +1,7 @@
 You can use the following examples.
 
+> **Note** Note, that mapping <kbd>TAB</kbd> may interfere with your snippet-engine.
+
 ## Super-Tab like mapping
 
 ### vim-vsnip
