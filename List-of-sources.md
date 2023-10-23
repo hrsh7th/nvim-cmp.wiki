@@ -66,7 +66,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `cmp_tabnine` - [tzachar/cmp-tabnine](https://github.com/tzachar/cmp-tabnine)
 - `copilot.vim` - [hrsh7th/cmp-copilot](https://github.com/hrsh7th/cmp-copilot): suggestions from [copilot.vim](https://github.com/github/copilot.vim)
 - `copilot.lua` - [zbirenbaum/copilot-cmp](https://github.com/zbirenbaum/copilot-cmp): suggestions from [copilot.lua](https://github.com/zbirenbaum/copilot.lua)
-- `codeium.nvim` – [jcdickinson/codeium.nvim](https://github.com/jcdickinson/codeium.nvim): suggestions from [Codeium](https://codeium.com/)
+- `codeium.nvim` – [Exafunction/codeium.nvim](https://github.com/Exafunction/codeium.nvim): suggestions from [Codeium](https://codeium.com/)
 
 ## CSS, Colors, and Font
 - `cmp-tw2css` - [jcha0713/cmp-tw2css](https://github.com/jcha0713/cmp-tw2css): tailwindcss to pure css
