@@ -471,3 +471,88 @@ cmp.setup({
 })
 ```
 </details>
+
+## Confirm candidate on TAB immediately when there's only one completion entry
+
+- If you're using manual completion
+  - Type some text, press <kbd>TAB</kbd>
+    - if there's only one possible completion, your text will be completed immediately
+    - if there are many completions, and you continue typing until there is only one candidate left
+      - press <kbd>TAB</kbd>, it will be completed immediately
+- If you're using auto completion
+  - Type some text, the completion menu pops up
+    - if there's only one possible completion, press <kbd>TAB</kbd> your text will be completed immediately
+    - if there are many completions, and you continue typing until there is only one candidate left
+      - press <kbd>TAB</kbd>, it will be completed immediately
+
+Insert mappings:
+
+<details> <summary>Show config</summary>
+
+```lua
+local has_words_before = function()
+  unpack = unpack or table.unpack
+  local line, col = unpack(vim.api.nvim_win_get_cursor(0))
+  return col ~= 0 and vim.api.nvim_buf_get_lines(0, line - 1, line, true)[1]:sub(col, col):match("%s") == nil
+end
+
+-- ... rest of your mappings
+    ['<Tab>'] = cmp.mapping(function(fallback)
+      if cmp.visible() then
+        if #cmp.get_entries() == 1 then
+          cmp.confirm({ select = true })
+        else
+          cmp.select_next_item()
+        end
+      --[[ Replace with your snippet engine (see above sections on this page)
+      elseif snippy.can_expand_or_advance() then
+        snippy.expand_or_advance() ]]
+      elseif has_words_before() then
+        cmp.complete()
+        if #cmp.get_entries() == 1 then
+          cmp.confirm({ select = true })
+        end
+      else
+        fallback()
+      end
+    end, { "i", "s" }),
+-- ... rest of your mappings
+```
+
+</details>
+
+Cmdline mappings:
+
+<details><summary>Show config</summary>
+
+```lua
+-- ... rest of your mappings
+    ['<Tab>'] = {
+      c = function(_)
+        if cmp.visible() then
+          if #cmp.get_entries() == 1 then
+            cmp.confirm({ select = true })
+          else
+            cmp.select_next_item()
+          end
+        else
+          cmp.complete()
+          if #cmp.get_entries() == 1 then
+            cmp.confirm({ select = true })
+          end
+        end
+      end,
+-- ... rest of your mappings
+```
+
+</details>
+
+If you're lazy loading `nvim-cmp` with Lazy.nvim, remember to include the Cmdline event.
+
+```lua
+  {
+    "hrsh7th/nvim-cmp",
+    event = { "InsertEnter", "CmdlineEnter" },
+    -- Rest of your plugin spec
+  },
+```
