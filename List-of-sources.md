@@ -110,3 +110,4 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `dynamic` - [uga-rosa/cmp-dynamic](https://github.com/uga-rosa/cmp-dynamic): Source of nvim-cmp to dynamically generate candidates using Lua functions.
 - `im` - [yehuohan/cmp-im](https://github.com/yehuohan/cmp-im): Input Method source for nvim-cmp to type, for example: Chinese words, within neovim.
 - `autohotkey` - [cmp-nvim-autohotkey](https://github.com/DasGandlaf/cmp-nvim-autohotkey): autohotkey functions and statements
+- `cmp_yanky` - [cmp_yanky](https://github.com/chrisgrieser/cmp_yanky): yank history (clipboard history) via [yanky.nvim](https://github.com/gbprod/yanky.nvim)
