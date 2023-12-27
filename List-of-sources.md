@@ -111,3 +111,4 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `im` - [yehuohan/cmp-im](https://github.com/yehuohan/cmp-im): Input Method source for nvim-cmp to type, for example: Chinese words, within neovim.
 - `autohotkey` - [nvim-autohotkey](https://github.com/DasGandlaf/nvim-autohotkey): autohotkey functions and statements
 - `cmp_yanky` - [cmp_yanky](https://github.com/chrisgrieser/cmp_yanky): yank history (clipboard history) via [yanky.nvim](https://github.com/gbprod/yanky.nvim)
+- `dotenv` - [cmp-dotenv](https://github.com/SergioRibera/cmp-dotenv): Load environment variables from the shell or from your `.env` files, support documentation and much more.
