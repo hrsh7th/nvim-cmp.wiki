@@ -82,6 +82,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 ## Dependencies
 - `crates` - [Saecki/crates.nvim](https://github.com/Saecki/crates.nvim): crates.io dependencies
 - `npm` - [David-Kunz/cmp-npm](https://github.com/David-Kunz/cmp-npm): npm packages and versions
+- `pypi` - [vrslev/cmp-pypi](https://github.com/vrslev/cmp-pypi): pypi package versions
 
 ## Note-Taking and (Academic) Writing
 - `cmp-vimtex` - [micangl/cmp-vimtex](https://github.com/micangl/cmp-vimtex) Bespoke Vimtex support
