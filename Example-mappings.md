@@ -542,6 +542,7 @@ Cmdline mappings:
           end
         end
       end,
+    }
 -- ... rest of your mappings
 ```
 
