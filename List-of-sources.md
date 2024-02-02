@@ -96,6 +96,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 ## Miscellaneous
 - `beancount` - [crispgm/cmp-beancount](https://github.com/crispgm/cmp-beancount): Beancount accounts
 - `cmp-csv` - [PhilippFeO/cmp-csv](https://github.com/PhilippFeO/cmp-csv): CSV based completion
+- `cmp-help-tags` - [PhilippFeO/cmp-help-tags](https://github.com/PhilippFeO/cmp-help-tags): Completion for Neovim's help tags
 - `ctags` - [delphinus/cmp-ctags](https://github.com/delphinus/cmp-ctags)
   - Similar: `ctags` - [quangnguyen30192/cmp-nvim-tags](https://github.com/quangnguyen30192/cmp-nvim-tags)
 - `dap` - [rcarriga/cmp-dap](https://github.com/rcarriga/cmp-dap)
