@@ -115,3 +115,4 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `autohotkey` - [nvim-autohotkey](https://github.com/DasGandlaf/nvim-autohotkey): autohotkey functions and statements
 - `cmp_yanky` - [cmp_yanky](https://github.com/chrisgrieser/cmp_yanky): yank history (clipboard history) via [yanky.nvim](https://github.com/gbprod/yanky.nvim)
 - `dotenv` - [cmp-dotenv](https://github.com/SergioRibera/cmp-dotenv): Load environment variables from the shell or from your `.env` files, support documentation and much more.
+- `symfony_router` - [cmp-symfony-router](https://github.com/fbuchlak/cmp-symfony-router): Source of symfony framework routes for nvim-cmp
