@@ -92,6 +92,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
   - Similar: `obs.nvim` – [IlyasYOY/obs.nvim](https://github.com/IlyasYOY/obs.nvim)
 - `pandoc_references` - [jc-doyle/cmp-pandoc-references](https://github.com/jc-doyle/cmp-pandoc-references): Pandoc + Markdown references / bibliography entries
 - Similar: `cmp_pandoc` - [aspeddro/cmp-pandoc.nvim](https://github.com/aspeddro/cmp-pandoc.nvim)
+- `zotcite`: [jalvesaq/cmp-zotcite](https://github.com/jalvesaq/cmp-zotcite): Zotero completion source.
 
 ## Miscellaneous
 - `beancount` - [crispgm/cmp-beancount](https://github.com/crispgm/cmp-beancount): Beancount accounts
@@ -105,6 +106,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `nvim_lua` - [hrsh7th/cmp-nvim-lua](https://github.com/hrsh7th/cmp-nvim-lua): Neovim's Lua API
 - `otter.nvim` - [jmbuhr/otter.nvim](https://github.com/jmbuhr/otter.nvim): completion for injected languages based on synced buffers
 - `plugins` - [KadoBOT/cmp-plugins](https://github.com/KadoBOT/cmp-plugins): Neovim plugins
+- `r` - [R.nvim/cmp-r](https://github.com/R-nvim/cmp-r): Source for R.
 - `treesitter` - [ray-x/cmp-treesitter](https://github.com/ray-x/cmp-treesitter): Treesitter nodes
 - `vim-dadbod-completion` - [kristijanhusak/vim-dadbod-completion](https://github.com/kristijanhusak/vim-dadbod-completion): database tables using vim-dadbod
 - `vlime` - [HiPhish/nvim-cmp-vlime](https://github.com/HiPhish/nvim-cmp-vlime): Common Lisp completion powered by [Vlime](https://github.com/vlime/vlime)
