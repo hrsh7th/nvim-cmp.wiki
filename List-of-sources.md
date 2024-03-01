@@ -78,6 +78,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `nvim-html-css` - [Jezda1337/nvim-html-css](https://github.com/Jezda1337/nvim-html-css): CSS Intellisense for HTML
 - `scss variables` - [cmp-scss](https://github.com/mmolhoek/cmp-scss): scss variable auto completion 
 - `sass-variables` - [pontusk/cmp-sass-variables](https://github.com/pontusk/cmp-sass-variables) Sass variables completion
+- `css-variables` - [roginfarrer/cmp-css-variables](https://github.com/roginfarrer/cmp-css-variables) CSS variables completion
 
 ## Dependencies
 - `crates` - [Saecki/crates.nvim](https://github.com/Saecki/crates.nvim): crates.io dependencies
