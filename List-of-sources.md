@@ -31,6 +31,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 
 ## Filesystem paths
 - `path` - [hrsh7th/cmp-path](https://github.com/hrsh7th/cmp-path): paths of files and folders
+- `async_path` - [FelipeLema/cmp-async-path](https://codeberg.org/FelipeLema/cmp-async-path): paths of files and folders; async fork that does not freeze neovim on big directories
 
 ## Git
 - `git` - [petertriho/cmp-git](https://github.com/petertriho/cmp-git): Git commits, github/gitlab issues, merge/pull requests, mentions, etc.
