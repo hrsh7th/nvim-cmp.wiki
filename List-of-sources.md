@@ -28,6 +28,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `nvim_lsp_signature_help` - [hrsh7th/cmp-nvim-lsp-signature-help](https://github.com/hrsh7th/cmp-nvim-lsp-signature-help)
 - `vim_lsp` - [dmitmel/cmp-vim-lsp](https://github.com/dmitmel/cmp-vim-lsp)
 - `diag-codes` - [JMarkin/cmp-diag-codes](https://github.com/JMarkin/cmp-diag-codes): lsp diagnostic codes
+- `cmp_lsp_rs` - [nvim-cmp-lsp-rs](https://github.com/zjp-CN/nvim-cmp-lsp-rs): Refine nvim-cmp completion behavior by applying useful filtering and sorting for candidates from Rust Analyzer. (Won't cause side effects on other cmp sources)
 
 ## Filesystem paths
 - `path` - [hrsh7th/cmp-path](https://github.com/hrsh7th/cmp-path): paths of files and folders
