@@ -112,6 +112,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `plugins` - [KadoBOT/cmp-plugins](https://github.com/KadoBOT/cmp-plugins): Neovim plugins
 - `r` - [R.nvim/cmp-r](https://github.com/R-nvim/cmp-r): Source for R.
 - `treesitter` - [ray-x/cmp-treesitter](https://github.com/ray-x/cmp-treesitter): Treesitter nodes
+- `sql` - [ray-x/cmp-sql](https://github.com/ray-x/cmp-sql): 800+ SQL keywords
 - `vim-dadbod-completion` - [kristijanhusak/vim-dadbod-completion](https://github.com/kristijanhusak/vim-dadbod-completion): database tables using vim-dadbod
 - `vlime` - [HiPhish/nvim-cmp-vlime](https://github.com/HiPhish/nvim-cmp-vlime): Common Lisp completion powered by [Vlime](https://github.com/vlime/vlime)
 - `lbdb` - [codybuell/cmp-lbdb](https://github.com/codybuell/cmp-lbdb)
