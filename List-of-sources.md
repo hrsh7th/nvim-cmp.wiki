@@ -71,6 +71,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `copilot.lua` - [zbirenbaum/copilot-cmp](https://github.com/zbirenbaum/copilot-cmp): suggestions from [copilot.lua](https://github.com/zbirenbaum/copilot.lua)
 - `codeium.nvim` – [Exafunction/codeium.nvim](https://github.com/Exafunction/codeium.nvim): suggestions from [Codeium](https://codeium.com/)
 - `fittencode.nvim` - [luozhiya/fittencode.nvim](https://github.com/luozhiya/fittencode.nvim): suggestions from [fittencode](https://code.fittentech.com/)
+- `supermaven-nvim` - [supermaven-inc/supermaven-nvim](https://github.com/supermaven-inc/supermaven-nvim): suggestions from [Supermaven](https://supermaven.com/)
 
 ## CSS, Colors, and Font
 - `cmp-tw2css` - [jcha0713/cmp-tw2css](https://github.com/jcha0713/cmp-tw2css): tailwindcss to pure css
