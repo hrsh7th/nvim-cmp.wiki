@@ -17,7 +17,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `buffer-lines` - [amarakon/nvim-cmp-buffer-lines](https://github.com/amarakon/nvim-cmp-buffer-lines)
 - `calc` - [hrsh7th/cmp-calc](https://github.com/hrsh7th/cmp-calc): evaluating mathematical expressions
 - `rpncalc` - [PhilRunninger/cmp-rpncalc](https://github.com/PhilRunninger/cmp-rpncalc/): evaluates Reverse Polish Notation mathematical expressions
-- `dictionary` - [uga-rosa/cmp-dictionary](https://github.com/uga-rosa/cmp-dictionary) **(ARCHIVED)**
+- `dictionary` - [uga-rosa/cmp-dictionary](https://github.com/uga-rosa/cmp-dictionary)
 - `digraphs` - [dmitmel/cmp-digraphs](https://github.com/dmitmel/cmp-digraphs): Vim digraphs
 - `omni` - [hrsh7th/cmp-omni](https://github.com/hrsh7th/cmp-omni): based on Vim's omnifunc
 - `spell` - [f3fora/cmp-spell](https://github.com/f3fora/cmp-spell): based on Vim's spellsuggest
