@@ -98,7 +98,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
   - Similar: `obs.nvim` – [IlyasYOY/obs.nvim](https://github.com/IlyasYOY/obs.nvim)
 - `pandoc_references` - [jc-doyle/cmp-pandoc-references](https://github.com/jc-doyle/cmp-pandoc-references): Pandoc + Markdown references / bibliography entries
 - Similar: `cmp_pandoc` - [aspeddro/cmp-pandoc.nvim](https://github.com/aspeddro/cmp-pandoc.nvim)
-- `yaml-tags1 - [Praczet/yaml-tags](https://github.com/Praczet/yaml-tags.nvim): Tags facilitator for markdown files 
+- `yaml-tags` - [Praczet/yaml-tags](https://github.com/Praczet/yaml-tags.nvim): Tags facilitator for markdown files 
 - `zotcite`: [jalvesaq/cmp-zotcite](https://github.com/jalvesaq/cmp-zotcite): Zotero completion source.
 
 ## Miscellaneous
