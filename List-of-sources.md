@@ -72,7 +72,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `codeium.nvim` – [Exafunction/codeium.nvim](https://github.com/Exafunction/codeium.nvim): suggestions from [Codeium](https://codeium.com/)
 - `fittencode.nvim` - [luozhiya/fittencode.nvim](https://github.com/luozhiya/fittencode.nvim): suggestions from [fittencode](https://code.fittentech.com/)
 - `supermaven-nvim` - [supermaven-inc/supermaven-nvim](https://github.com/supermaven-inc/supermaven-nvim): suggestions from [Supermaven](https://supermaven.com/)
-- `minuet-ai.nvim` - [milanglacier/minuet-ai.nvim](https://github.com/milanglacier/minuet-ai.nvim?tab=readme-ov-file#integration-with-lazyvim): code completion using popular LLMs, including OpenAI, Claude, Gemini, and more.
+- `minuet-ai.nvim` - [milanglacier/minuet-ai.nvim](https://github.com/milanglacier/minuet-ai.nvim): code completion using popular LLMs, including OpenAI, Claude, Gemini, and more.
 
 ## CSS, Colors, and Font
 - `cmp-tw2css` - [jcha0713/cmp-tw2css](https://github.com/jcha0713/cmp-tw2css): tailwindcss to pure css
