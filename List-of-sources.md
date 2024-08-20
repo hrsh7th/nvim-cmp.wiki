@@ -91,6 +91,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `npm` - [David-Kunz/cmp-npm](https://github.com/David-Kunz/cmp-npm): npm packages and versions
 - `pypi` - [vrslev/cmp-pypi](https://github.com/vrslev/cmp-pypi): pypi package versions
 - `go packages` - [Snikimonkd/cmp-go-pkgs](https://github.com/Snikimonkd/cmp-go-pkgs): golang packages
+- `buck targets` - [srv-meta/buck-vim-plugin](https://github.com/srv-meta/buck-vim-plugin): buck/buck2 targets
 
 ## Note-Taking and (Academic) Writing
 - `cmp-vimtex` - [micangl/cmp-vimtex](https://github.com/micangl/cmp-vimtex) Bespoke Vimtex support
