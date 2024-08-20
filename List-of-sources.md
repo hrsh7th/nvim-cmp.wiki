@@ -3,6 +3,7 @@ Here is a list of available source plugins. Within each category, they are sorte
 Do you miss a specific plugin? Feel free to add it to the list by editing this Wiki page (please add it in alphabetical order for consistency)!
 
 ## Snippets
+- `cmp-sign` - [crazyhulk/cmp-sign](https://github.com/crazyhulk/cmp-sign) function sign completion
 - `luasnip` - [saadparwaiz1/cmp_luasnip](https://github.com/saadparwaiz1/cmp_luasnip)
 - `luasnip-choice` - [L3MON4D3/cmp-luasnip-choice](https://github.com/L3MON4D3/cmp-luasnip-choice): forked from [doxnit/cmp-luasnip-choice](https://github.com/doxnit/cmp-luasnip-choice) due to issues (March 2023)
 - `neosnippet` - [notomo/cmp-neosnippet](https://github.com/notomo/cmp-neosnippet)
