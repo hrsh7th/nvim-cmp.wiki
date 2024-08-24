@@ -44,6 +44,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 ## Command line
 - `cmdline` - [hrsh7th/cmp-cmdline](https://github.com/hrsh7th/cmp-cmdline): command line suggestions
 - `cmp-cmdline-history` - [dmitmel/cmp-cmdline-history](https://github.com/dmitmel/cmp-cmdline-history): results from command-line or search histories
+- `cmp-cmdline-prompt` - [teramako/cmp-cmdline-prompt.nvim](https://github.com/teramako/cmp-cmdline-prompt.nvim): command line `input()` prompt.
 
 ## Fuzzy finding
 - `fuzzy_buffer` - [tzachar/cmp-fuzzy-buffer](https://github.com/tzachar/cmp-fuzzy-buffer): fuzzy.nvim buffer words
