@@ -72,6 +72,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `copilot.vim` - [hrsh7th/cmp-copilot](https://github.com/hrsh7th/cmp-copilot): suggestions from [copilot.vim](https://github.com/github/copilot.vim)
 - `copilot.lua` - [zbirenbaum/copilot-cmp](https://github.com/zbirenbaum/copilot-cmp): suggestions from [copilot.lua](https://github.com/zbirenbaum/copilot.lua)
 - `codeium.nvim` – [Exafunction/codeium.nvim](https://github.com/Exafunction/codeium.nvim): suggestions from [Codeium](https://codeium.com/)
+- `sg.nvim` – [sourcegraph/sg.nvim](https://github.com/sourcegraph/sg.nvim): suggestions from [Cody](https://sourcegraph.com/cody)
 - `fittencode.nvim` - [luozhiya/fittencode.nvim](https://github.com/luozhiya/fittencode.nvim): suggestions from [fittencode](https://code.fittentech.com/)
 - `supermaven-nvim` - [supermaven-inc/supermaven-nvim](https://github.com/supermaven-inc/supermaven-nvim): suggestions from [Supermaven](https://supermaven.com/)
 - `minuet-ai.nvim` - [milanglacier/minuet-ai.nvim](https://github.com/milanglacier/minuet-ai.nvim): code completion using popular LLMs, including OpenAI, Claude, Gemini, and more.
