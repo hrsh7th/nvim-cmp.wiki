@@ -132,3 +132,4 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `cmp-yank` - [cmp-yank](https://github.com/kbwo/cmp-yank) Source of yank history like [coc-yank](https://github.com/neoclide/coc-yank)
 - `dotenv` - [cmp-dotenv](https://github.com/SergioRibera/cmp-dotenv): Load environment variables from the shell or from your `.env` files, support documentation and much more.
 - `symfony_router` - [cmp-symfony-router](https://github.com/fbuchlak/cmp-symfony-router): Source of symfony framework routes for nvim-cmp
+- `cmp_mediawiki` [vim-mediawiki](https://github.com/m-pilia/vim-mediawiki): Source of page names and template parameter names when editing wiki pages.
