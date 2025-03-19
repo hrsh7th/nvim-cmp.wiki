@@ -8,21 +8,18 @@ See https://github.com/hrsh7th/nvim-cmp/issues/519#issuecomment-1091109258
 
 ### Disabling completion in certain contexts, such as comments
 
-See https://github.com/hrsh7th/nvim-cmp/pull/676#issuecomment-1002532096
+See https://github.com/hrsh7th/nvim-cmp/pull/676#issuecomment-2736795535
 
 ```lua
-cmp.setup({
-    enabled = function()
-      -- disable completion in comments
-      local context = require 'cmp.config.context'
-      -- keep command mode completion enabled when cursor is in a comment
-      if vim.api.nvim_get_mode().mode == 'c' then
-        return true
-      else
-        return not context.in_treesitter_capture("comment") 
-          and not context.in_syntax_group("Comment")
-      end
-    end
+require('cmp').setup({
+  enabled = function()
+    local disabled = false
+    disabled = disabled or (vim.api.nvim_get_option_value('buftype', { buf = 0 }) == 'prompt')
+    disabled = disabled or (vim.fn.reg_recording() ~= '')
+    disabled = disabled or (vim.fn.reg_executing() ~= '')
+    disabled = disabled or require('cmp.config.context').in_treesitter_capture('comment')
+    return not disabled
+  end,
 })
 ```
 
