@@ -110,6 +110,10 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `yaml-tags` - [Praczet/yaml-tags](https://github.com/Praczet/yaml-tags.nvim): Tags facilitator for markdown files 
 - `zotcite`: [jalvesaq/cmp-zotcite](https://github.com/jalvesaq/cmp-zotcite): Zotero completion source.
 
+## Ruby on Rails
+- `rails-fixture-names` - [wassimk/cmp-rails-fixture-names](https://github.com/wassimk/cmp-rails-fixture-names): fixture names completion (e.g., completing 'bob' when typing 'users(:')
+- `rails-fixture-types` - [wassimk/cmp-rails-fixture-types](https://github.com/wassimk/cmp-rails-fixture-types): fixture types completion (e.g., completing 'users' for the User model)
+
 ## Miscellaneous
 - `beancount` - [crispgm/cmp-beancount](https://github.com/crispgm/cmp-beancount): Beancount accounts
 - `cmp-csv` - [PhilippFeO/cmp-csv](https://github.com/PhilippFeO/cmp-csv): CSV based completion
