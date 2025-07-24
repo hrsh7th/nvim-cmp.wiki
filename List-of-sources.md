@@ -141,3 +141,4 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `dotenv` - [cmp-dotenv](https://github.com/SergioRibera/cmp-dotenv): Load environment variables from the shell or from your `.env` files, support documentation and much more.
 - `symfony_router` - [cmp-symfony-router](https://github.com/fbuchlak/cmp-symfony-router): Source of symfony framework routes for nvim-cmp
 - `cmp_mediawiki` - [vim-mediawiki](https://github.com/m-pilia/vim-mediawiki): Source of page names and template parameter names when editing wiki pages.
+- `cmp_variable_type` - [cmp-variable-type](https://github.com/gbroques/cmp-variable-type): Source of lowerCamelCase variable names based on type for strongly-typed languages such as Java. For example, suggest 'completableFuture' and 'future' for a variable with the type `CompletableFuture`.
