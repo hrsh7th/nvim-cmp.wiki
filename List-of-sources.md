@@ -142,3 +142,4 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `symfony_router` - [cmp-symfony-router](https://github.com/fbuchlak/cmp-symfony-router): Source of symfony framework routes for nvim-cmp
 - `cmp_mediawiki` - [vim-mediawiki](https://github.com/m-pilia/vim-mediawiki): Source of page names and template parameter names when editing wiki pages.
 - `cmp_variable_type` - [cmp-variable-type](https://github.com/gbroques/cmp-variable-type): Source of lowerCamelCase variable names based on type for strongly-typed languages such as Java. For example, suggest 'completableFuture' and 'future' for a variable with the type `CompletableFuture`.
+- `cmp-ripgrep-flags` - [cmp-ripgrep-flags](https://github.com/gbroques/cmp-ripgrep-flags): Source of `rg` flags for use in plugins such as [nvim-telescope/telescope-live-grep-args.nvim](https://github.com/nvim-telescope/telescope-live-grep-args.nvim).
