@@ -56,10 +56,10 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 
 ## Shell
 - `fish` - [mtoohey31/cmp-fish](https://github.com/mtoohey31/cmp-fish): Fish shell
-- `tmux` - [andersevenrud/cmp-tmux](https://github.com/andersevenrud/cmp-tmux): Tmux
-- `zsh` - [tamago324/cmp-zsh](https://github.com/tamago324/cmp-zsh): Zsh shell
 - `kitty` - [garyhurtz/cmp_kitty](https://github.com/garyhurtz/cmp_kitty): Kitty Terminal
 - `nushell` - [CharlesTaylor7/cmp-nushell-history](https://github.com/CharlesTaylor7/cmp-nushell-history): Nushell History
+- `tmux` - [andersevenrud/cmp-tmux](https://github.com/andersevenrud/cmp-tmux): Tmux
+- `zsh` - [tamago324/cmp-zsh](https://github.com/tamago324/cmp-zsh): Zsh shell
 
 ## Icons, Symbols, and Emojis
 - `emoji` - [hrsh7th/cmp-emoji](https://github.com/hrsh7th/cmp-emoji): Markdown emojis
