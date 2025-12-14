@@ -59,6 +59,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `tmux` - [andersevenrud/cmp-tmux](https://github.com/andersevenrud/cmp-tmux): Tmux
 - `zsh` - [tamago324/cmp-zsh](https://github.com/tamago324/cmp-zsh): Zsh shell
 - `kitty` - [garyhurtz/cmp_kitty](https://github.com/garyhurtz/cmp_kitty): Kitty Terminal
+- `nushell` - [CharlesTaylor7/cmp-nushell-history](https://github.com/CharlesTaylor7/cmp-nushell-history): Nushell History
 
 ## Icons, Symbols, and Emojis
 - `emoji` - [hrsh7th/cmp-emoji](https://github.com/hrsh7th/cmp-emoji): Markdown emojis
