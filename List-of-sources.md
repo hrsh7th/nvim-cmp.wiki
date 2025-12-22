@@ -105,7 +105,6 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `orgmode` - [nvim-orgmode/orgmode](https://github.com/nvim-orgmode/orgmode)
 - `vimwiki-tags` - [pontusk/cmp-vimwiki-tags](https://github.com/pontusk/cmp-vimwiki-tags) Tags inside your VimWiki
 - `obsidian.nvim` – [epwalsh/obsidian.nvim](https://github.com/epwalsh/obsidian.nvim)
-  - Similar: `obs.nvim` – [IlyasYOY/obs.nvim](https://github.com/IlyasYOY/obs.nvim)
 - `pandoc_references` - [jc-doyle/cmp-pandoc-references](https://github.com/jc-doyle/cmp-pandoc-references): Pandoc + Markdown references / bibliography entries
 - Similar: `cmp_pandoc` - [aspeddro/cmp-pandoc.nvim](https://github.com/aspeddro/cmp-pandoc.nvim)
 - `yaml-tags` - [Praczet/yaml-tags](https://github.com/Praczet/yaml-tags.nvim): Tags facilitator for markdown files 
