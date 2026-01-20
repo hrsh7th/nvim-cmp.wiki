@@ -126,7 +126,6 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `nvim_lua` - [hrsh7th/cmp-nvim-lua](https://github.com/hrsh7th/cmp-nvim-lua): Neovim's Lua API
 - `otter.nvim` - [jmbuhr/otter.nvim](https://github.com/jmbuhr/otter.nvim): completion for injected languages based on synced buffers
 - `plugins` - [KadoBOT/cmp-plugins](https://github.com/KadoBOT/cmp-plugins): Neovim plugins
-- `r` - [R.nvim/cmp-r](https://github.com/R-nvim/cmp-r): Source for R.
 - `treesitter` - [ray-x/cmp-treesitter](https://github.com/ray-x/cmp-treesitter): Treesitter nodes
 - `sql` - [ray-x/cmp-sql](https://github.com/ray-x/cmp-sql): 800+ SQL keywords
 - `vim-dadbod-completion` - [kristijanhusak/vim-dadbod-completion](https://github.com/kristijanhusak/vim-dadbod-completion): database tables using vim-dadbod
