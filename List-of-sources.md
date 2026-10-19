@@ -43,6 +43,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `conventionalcommits` - [davidsierradz/cmp-conventionalcommits](https://github.com/davidsierradz/cmp-conventionalcommits): Conventional Commits keywords (e.g. 'feat' / 'chore')
 - `commit` - [Dosx001/cmp-commit](https://github.com/Dosx001/cmp-commit): File names inside git repo. Custom word list and abbreviations per repo.
 - `gitmoji` - [Dynge/gitmoji.nvim](https://github.com/Dynge/gitmoji.nvim): [Gitmoji](https://gitmoji.dev/) completions.
+- `cmp-git-trailers` - [fionn/cmp-git-trailers](https://github.com/fionn/cmp-git-trailers): Git trailers.
 
 ## Command line
 - `cmdline` - [hrsh7th/cmp-cmdline](https://github.com/hrsh7th/cmp-cmdline): command line suggestions
