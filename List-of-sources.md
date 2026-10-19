@@ -69,6 +69,7 @@ Do you miss a specific plugin? Feel free to add it to the list by editing this W
 - `latex_symbols` - [kdheepak/cmp-latex-symbols](https://github.com/kdheepak/cmp-latex-symbols)
 - Similar: [amarakon/nvim-cmp-lua-latex-symbols](https://github.com/amarakon/nvim-cmp-lua-latex-symbols)  
 - `agda-symbols` - [Arkissa/cmp-agda-symbols](https://github.com/Arkissa/cmp-agda-symbols)
+- `unitex` - [fionn/cmp-unitex](https://github.com/fionn/cmp-unitex): Insert unicode via LaTeX commands. 
 
 ## AI
 - `cmp-ai` - [tzachar/cmp-ai](https://github.com/tzachar/cmp-ai): Any AI completion/chat to cmp
